@@ -1,0 +1,619 @@
+{
+  "audit_metadata": {
+    "timestamp": "2026-08-17T16:31:01.161Z",
+    "flutter_version": "unknown",
+    "dart_version": "unknown",
+    "total_packages_scanned": 26,
+    "execution_time_ms": 177217
+  },
+  "summary": {
+    "total": 26,
+    "vibrant": 13,
+    "stable": 9,
+    "outdated": 4,
+    "abandoned": 0,
+    "end_of_life": 0
+  },
+  "packages": [
+    {
+      "name": "cached_network_image",
+      "installed_version": "3.4.1",
+      "latest_version": "3.4.1",
+      "status": "Outdated",
+      "vibrancy_score": 36.1,
+      "pub_points": 150,
+      "stars": 2585,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/cached_network_image",
+      "repository_url": "https://github.com/Baseflow/flutter_cached_network_image",
+      "license": null,
+      "archive_size_bytes": 292939,
+      "bloat_rating": 2,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "cloud_firestore",
+      "installed_version": "6.8.0",
+      "latest_version": "6.8.0",
+      "status": "Vibrant",
+      "vibrancy_score": 83.9,
+      "pub_points": 150,
+      "stars": 9245,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/cloud_firestore",
+      "repository_url": "https://github.com/firebase/flutterfire/tree/main/packages/cloud_firestore/cloud_firestore",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 885382,
+      "bloat_rating": 5,
+      "file_usage_count": 5,
+      "file_usages": [
+        {
+          "file_path": "lib/services/user_service.dart",
+          "line": 1,
+          "import_line": 1
+        },
+        {
+          "file_path": "lib/services/trajet_service.dart",
+          "line": 1,
+          "import_line": 1
+        },
+        {
+          "file_path": "lib/screens/home/menu/profile_screen.dart",
+          "line": 5,
+          "import_line": 5
+        },
+        {
+          "file_path": "lib/screens/auth/registration_screen.dart",
+          "line": 1,
+          "import_line": 1
+        },
+        {
+          "file_path": "lib/models/user_model.dart",
+          "line": 1,
+          "import_line": 1
+        }
+      ]
+    },
+    {
+      "name": "connectivity_plus",
+      "installed_version": "7.3.1",
+      "latest_version": "7.3.1",
+      "status": "Vibrant",
+      "vibrancy_score": 83.3,
+      "pub_points": 160,
+      "stars": 1871,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/connectivity_plus",
+      "repository_url": "https://github.com/fluttercommunity/plus_plugins/tree/main/packages/connectivity_plus/connectivity_plus",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 296969,
+      "bloat_rating": 0,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "cupertino_icons",
+      "installed_version": "1.0.9",
+      "latest_version": "1.0.9",
+      "status": "Stable",
+      "vibrancy_score": 57.5,
+      "pub_points": 160,
+      "stars": 5287,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/cupertino_icons",
+      "repository_url": "https://github.com/flutter/packages/tree/main/third_party/packages/cupertino_icons",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 2601144,
+      "bloat_rating": 0,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "firebase_auth",
+      "installed_version": "6.5.7",
+      "latest_version": "6.5.7",
+      "status": "Vibrant",
+      "vibrancy_score": 84.8,
+      "pub_points": 160,
+      "stars": 9245,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/firebase_auth",
+      "repository_url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_auth/firebase_auth",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 391464,
+      "bloat_rating": 3,
+      "file_usage_count": 7,
+      "file_usages": [
+        {
+          "file_path": "lib/services/user_service.dart",
+          "line": 2,
+          "import_line": 2
+        },
+        {
+          "file_path": "lib/services/trajet_service.dart",
+          "line": 2,
+          "import_line": 2
+        },
+        {
+          "file_path": "lib/services/auth_service.dart",
+          "line": 1,
+          "import_line": 1
+        },
+        {
+          "file_path": "lib/screens/home/options_screen.dart",
+          "line": 3,
+          "import_line": 3
+        },
+        {
+          "file_path": "lib/screens/auth/registration_screen.dart",
+          "line": 2,
+          "import_line": 2
+        },
+        {
+          "file_path": "lib/screens/auth/auth_screen.dart",
+          "line": 1,
+          "import_line": 1
+        },
+        {
+          "file_path": "lib/app.dart",
+          "line": 1,
+          "import_line": 1
+        }
+      ]
+    },
+    {
+      "name": "firebase_core",
+      "installed_version": "4.13.0",
+      "latest_version": "4.13.0",
+      "status": "Vibrant",
+      "vibrancy_score": 84.8,
+      "pub_points": 160,
+      "stars": 9245,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/firebase_core",
+      "repository_url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 263160,
+      "bloat_rating": 0,
+      "file_usage_count": 2,
+      "file_usages": [
+        {
+          "file_path": "lib/main.dart",
+          "line": 1,
+          "import_line": 1
+        },
+        {
+          "file_path": "lib/firebase_options.dart",
+          "line": 4,
+          "import_line": 4
+        }
+      ]
+    },
+    {
+      "name": "firebase_messaging",
+      "installed_version": "16.5.0",
+      "latest_version": "16.5.0",
+      "status": "Vibrant",
+      "vibrancy_score": 84.8,
+      "pub_points": 160,
+      "stars": 9245,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/firebase_messaging",
+      "repository_url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_messaging/firebase_messaging",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 710249,
+      "bloat_rating": 0,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "firebase_storage",
+      "installed_version": "13.4.6",
+      "latest_version": "13.4.6",
+      "status": "Vibrant",
+      "vibrancy_score": 82.9,
+      "pub_points": 140,
+      "stars": 9245,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/firebase_storage",
+      "repository_url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_storage/firebase_storage",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 276906,
+      "bloat_rating": 1,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/screens/home/menu/profile_screen.dart",
+          "line": 4,
+          "import_line": 4
+        }
+      ]
+    },
+    {
+      "name": "flutter_launcher_icons",
+      "installed_version": "0.14.4",
+      "latest_version": "0.14.4",
+      "status": "Outdated",
+      "vibrancy_score": 6.2,
+      "pub_points": 150,
+      "stars": 2120,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/flutter_launcher_icons",
+      "repository_url": "https://github.com/fluttercommunity/flutter_launcher_icons/",
+      "license": "MIT",
+      "archive_size_bytes": 1276191,
+      "bloat_rating": 3,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "flutter_lints",
+      "installed_version": "6.0.0",
+      "latest_version": "6.0.0",
+      "status": "Stable",
+      "vibrancy_score": 57.5,
+      "pub_points": 160,
+      "stars": 5287,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/flutter_lints",
+      "repository_url": "https://github.com/flutter/packages/tree/main/packages/flutter_lints",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 4980,
+      "bloat_rating": 0,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "flutter_local_notifications",
+      "installed_version": "22.2.0",
+      "latest_version": "22.3.0",
+      "status": "Vibrant",
+      "vibrancy_score": 74,
+      "pub_points": 150,
+      "stars": 2660,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/flutter_local_notifications",
+      "repository_url": "https://github.com/MaikuB/flutter_local_notifications/tree/master/flutter_local_notifications",
+      "license": null,
+      "archive_size_bytes": 770676,
+      "bloat_rating": 4,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "flutter_map",
+      "installed_version": "8.3.1",
+      "latest_version": "8.3.1",
+      "status": "Vibrant",
+      "vibrancy_score": 76,
+      "pub_points": 160,
+      "stars": 0,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/flutter_map",
+      "repository_url": "https://github.com/fleaflet/flutter_map",
+      "license": null,
+      "archive_size_bytes": 926952,
+      "bloat_rating": 6,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/screens/home/maps/map_screen.dart",
+          "line": 2,
+          "import_line": 2
+        }
+      ]
+    },
+    {
+      "name": "flutter_spinkit",
+      "installed_version": "5.2.2",
+      "latest_version": "5.2.2",
+      "status": "Outdated",
+      "vibrancy_score": 16.8,
+      "pub_points": 140,
+      "stars": 3143,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/flutter_spinkit",
+      "repository_url": "https://github.com/jogboms/flutter_spinkit",
+      "license": "MIT",
+      "archive_size_bytes": 1828277,
+      "bloat_rating": 3,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "geocoding",
+      "installed_version": "5.0.0",
+      "latest_version": "5.0.0",
+      "status": "Vibrant",
+      "vibrancy_score": 73,
+      "pub_points": 160,
+      "stars": 154,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/geocoding",
+      "repository_url": "https://github.com/baseflow/flutter-geocoding/tree/main/geocoding",
+      "license": "MIT",
+      "archive_size_bytes": 279215,
+      "bloat_rating": 0,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "geolocator",
+      "installed_version": "14.0.3",
+      "latest_version": "14.0.3",
+      "status": "Vibrant",
+      "vibrancy_score": 72.2,
+      "pub_points": 160,
+      "stars": 1332,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/geolocator",
+      "repository_url": "https://github.com/baseflow/flutter-geolocator/tree/main/geolocator",
+      "license": "MIT",
+      "archive_size_bytes": 282416,
+      "bloat_rating": 0,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/services/location_service.dart",
+          "line": 1,
+          "import_line": 1
+        }
+      ]
+    },
+    {
+      "name": "google_maps_flutter",
+      "installed_version": "2.18.0",
+      "latest_version": "2.18.0",
+      "status": "Stable",
+      "vibrancy_score": 59.1,
+      "pub_points": 150,
+      "stars": 5287,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/google_maps_flutter",
+      "repository_url": "https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 162263,
+      "bloat_rating": 2,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "image_picker",
+      "installed_version": "1.2.3",
+      "latest_version": "1.2.3",
+      "status": "Stable",
+      "vibrancy_score": 60,
+      "pub_points": 160,
+      "stars": 5287,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/image_picker",
+      "repository_url": "https://github.com/flutter/packages/tree/main/packages/image_picker/image_picker",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 279429,
+      "bloat_rating": 1,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/screens/home/menu/profile_screen.dart",
+          "line": 3,
+          "import_line": 3
+        }
+      ]
+    },
+    {
+      "name": "intl",
+      "installed_version": "0.20.3",
+      "latest_version": "0.20.3",
+      "status": "Vibrant",
+      "vibrancy_score": 78.8,
+      "pub_points": 160,
+      "stars": 83,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/intl",
+      "repository_url": "https://github.com/dart-lang/i18n/tree/main/pkgs/intl",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 302642,
+      "bloat_rating": 7,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "latlong2",
+      "installed_version": "0.10.1",
+      "latest_version": "0.10.1",
+      "status": "Stable",
+      "vibrancy_score": 62.6,
+      "pub_points": 150,
+      "stars": 0,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/latlong2",
+      "repository_url": "https://github.com/ThexXTURBOXx/dart-latlong",
+      "license": null,
+      "archive_size_bytes": 4766973,
+      "bloat_rating": 2,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/screens/home/maps/map_screen.dart",
+          "line": 3,
+          "import_line": 3
+        }
+      ]
+    },
+    {
+      "name": "path",
+      "installed_version": "1.9.1",
+      "latest_version": "1.9.1",
+      "status": "Stable",
+      "vibrancy_score": 67,
+      "pub_points": 160,
+      "stars": 72,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/path",
+      "repository_url": "https://github.com/dart-lang/core/tree/main/pkgs/path",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 45282,
+      "bloat_rating": 3,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/database/database_helper.dart",
+          "line": 1,
+          "import_line": 1
+        }
+      ]
+    },
+    {
+      "name": "path_provider",
+      "installed_version": "2.1.6",
+      "latest_version": "2.1.6",
+      "status": "Stable",
+      "vibrancy_score": 60,
+      "pub_points": 160,
+      "stars": 5287,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/path_provider",
+      "repository_url": "https://github.com/flutter/packages/tree/main/packages/path_provider/path_provider",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 163311,
+      "bloat_rating": 0,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "provider",
+      "installed_version": "6.1.5+1",
+      "latest_version": "6.1.5+1",
+      "status": "Outdated",
+      "vibrancy_score": 14.4,
+      "pub_points": 150,
+      "stars": 0,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/provider",
+      "repository_url": "https://github.com/rrousselGit/provider",
+      "license": "MIT",
+      "archive_size_bytes": 9236844,
+      "bloat_rating": 4,
+      "file_usage_count": 2,
+      "file_usages": [
+        {
+          "file_path": "lib/screens/home/options_screen.dart",
+          "line": 2,
+          "import_line": 2
+        },
+        {
+          "file_path": "lib/main.dart",
+          "line": 3,
+          "import_line": 3
+        }
+      ]
+    },
+    {
+      "name": "shared_preferences",
+      "installed_version": "2.5.5",
+      "latest_version": "2.5.5",
+      "status": "Stable",
+      "vibrancy_score": 62.5,
+      "pub_points": 160,
+      "stars": 5287,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/shared_preferences",
+      "repository_url": "https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 14100667,
+      "bloat_rating": 2,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/providers/theme_provider.dart",
+          "line": 2,
+          "import_line": 2
+        }
+      ]
+    },
+    {
+      "name": "sqflite",
+      "installed_version": "2.4.2+1",
+      "latest_version": "2.4.3",
+      "status": "Vibrant",
+      "vibrancy_score": 72.9,
+      "pub_points": 160,
+      "stars": 0,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/sqflite",
+      "repository_url": "https://github.com/tekartik/sqflite/tree/master/sqflite",
+      "license": "BSD-2-Clause",
+      "archive_size_bytes": 48318,
+      "bloat_rating": 0,
+      "file_usage_count": 1,
+      "file_usages": [
+        {
+          "file_path": "lib/database/database_helper.dart",
+          "line": 2,
+          "import_line": 2
+        }
+      ]
+    },
+    {
+      "name": "url_launcher",
+      "installed_version": "6.3.2",
+      "latest_version": "6.3.2",
+      "status": "Stable",
+      "vibrancy_score": 60,
+      "pub_points": 160,
+      "stars": 5287,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/url_launcher",
+      "repository_url": "https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher",
+      "license": "BSD-3-Clause",
+      "archive_size_bytes": 194701,
+      "bloat_rating": 1,
+      "file_usage_count": 0,
+      "file_usages": []
+    },
+    {
+      "name": "uuid",
+      "installed_version": "4.6.0",
+      "latest_version": "4.6.0",
+      "status": "Vibrant",
+      "vibrancy_score": 81.2,
+      "pub_points": 160,
+      "stars": 0,
+      "is_discontinued": false,
+      "is_unlisted": false,
+      "pub_dev_url": "https://pub.dev/packages/uuid",
+      "repository_url": "https://github.com/Daegalus/dart-uuid",
+      "license": "MIT",
+      "archive_size_bytes": 251325,
+      "bloat_rating": 3,
+      "file_usage_count": 0,
+      "file_usages": []
+    }
+  ]
+}

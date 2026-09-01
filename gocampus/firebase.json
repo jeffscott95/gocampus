@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "gocampus-c3a5e",
+          "appId": "1:698187460939:android:866f1513a13e5d889178ce",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "gocampus-c3a5e",
+          "configurations": {
+            "android": "1:698187460939:android:866f1513a13e5d889178ce",
+            "ios": "1:698187460939:ios:bac2ccffb0088af69178ce",
+            "macos": "1:698187460939:ios:bac2ccffb0088af69178ce",
+            "web": "1:698187460939:web:9bafcffd43b408b69178ce",
+            "windows": "1:698187460939:web:4f4e58040b6ecf809178ce"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
