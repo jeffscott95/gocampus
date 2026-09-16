@@ -2,8 +2,20 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 import '../models/trajet_model.dart';
+import 'historique_service.dart';
+import 'notification_service.dart';
 
 class TrajetService {
+  // NOUVEAU : pour enregistrer "Trajet terminé" dans l'historique
+  // quand un trajet passe à ce statut (bouton manuel ou expiration
+  // automatique).
+  final HistoriqueService _historiqueService = HistoriqueService();
+
+  // NOUVEAU : pour notifier les passagers acceptés quand le trajet
+  // se termine ou est annulé.
+  final NotificationService _notificationService =
+      NotificationService();
+
   final FirebaseFirestore _firestore =
       FirebaseFirestore.instance;
 
@@ -31,6 +43,17 @@ class TrajetService {
   // ============================================================
 
   User? get _currentUser => _auth.currentUser;
+
+  // ============================================================
+  // DURÉE DE VIE MAXIMALE D'UN TRAJET
+  // ============================================================
+  //
+  // NOUVEAU : comme un statut WhatsApp, un trajet expire 24h après
+  // sa publication, même si son heure de départ n'est pas encore
+  // passée (ex : trajet publié pour dans 3 jours -> il expirera
+  // quand même au bout de 24h s'il n'a pas eu lieu).
+
+  static const Duration _dureeVieMax = Duration(hours: 24);
 
   // ============================================================
   // CONVERTIR DATE
@@ -120,6 +143,24 @@ class TrajetService {
       return true;
     }
 
+    // ==========================================================
+    // NOUVEAU : EXPIRATION 24H APRÈS LA PUBLICATION
+    // ==========================================================
+
+    final DateTime? creation =
+        _convertirDate(data['dateCreation']);
+
+    if (creation != null &&
+        DateTime.now().isAfter(
+          creation.add(_dureeVieMax),
+        )) {
+      return true;
+    }
+
+    // ==========================================================
+    // EXPIRATION À L'HEURE DE DÉPART (déjà existant)
+    // ==========================================================
+
     final depart =
         _dateHeureDepart(data);
 
@@ -158,6 +199,45 @@ class TrajetService {
         'dateFin':
             FieldValue.serverTimestamp(),
       });
+
+      // ==========================================================
+      // NOUVEAU : HISTORIQUE (EXPIRATION AUTOMATIQUE)
+      // ==========================================================
+      //
+      // Cette méthode peut être déclenchée depuis la session de
+      // N'IMPORTE QUEL utilisateur qui consulte la liste des
+      // trajets (ex : un convoyé qui tombe sur un trajet expiré
+      // appartenant à un autre convoyeur). On n'enregistre donc
+      // l'entrée d'historique QUE si l'utilisateur actuellement
+      // connecté est bien le propriétaire (conducteur) du trajet
+      // — sinon on tenterait d'écrire dans l'historique de
+      // quelqu'un d'autre, ce qui n'a pas de sens et échouerait
+      // de toute façon côté règles Firestore.
+
+      final User? user = _currentUser;
+
+      final String uidConducteur =
+          (data['uidConducteur'] ?? '')
+              .toString();
+
+      if (user != null &&
+          user.uid == uidConducteur) {
+        try {
+          await _historiqueService
+              .enregistrerTrajetTermine(
+            trajetId: doc.id,
+            depart:
+                (data['depart'] ?? '')
+                    .toString(),
+            destination:
+                (data['destination'] ?? '')
+                    .toString(),
+          );
+        } catch (_) {
+          // L'historique est secondaire :
+          // ne jamais bloquer l'app pour ça.
+        }
+      }
     } catch (_) {
       // Ne jamais bloquer l'application
       // si la synchronisation échoue.
@@ -168,9 +248,22 @@ class TrajetService {
   // CONVERTIR DOCUMENT EN TRAJET
   // ============================================================
 
+  // FIX: le paramètre "masquerSiComplet" permet de distinguer deux
+  // usages différents :
+  //  - Recherche/liste publique (masquerSiComplet: true, défaut) :
+  //    un trajet sans place disponible ne doit pas apparaître,
+  //    puisqu'un nouveau convoyé ne peut plus le réserver.
+  //  - Vue du convoyeur sur SON PROPRE trajet (masquerSiComplet:
+  //    false) : le trajet doit rester visible tant qu'il est actif,
+  //    même s'il n'a plus de place — le convoyeur a toujours un
+  //    trajet en cours à terminer avec son/ses passager(s).
+  // Avant, cette règle était appliquée partout sans distinction :
+  // dès qu'un trajet à 1 place se remplissait, il disparaissait
+  // aussi de "Mon trajet en cours" côté convoyeur.
   TrajetModel? _convertirDocument(
-    DocumentSnapshot<Map<String, dynamic>> doc,
-  ) {
+    DocumentSnapshot<Map<String, dynamic>> doc, {
+    bool masquerSiComplet = true,
+  }) {
     final data = doc.data();
 
     if (data == null) {
@@ -189,7 +282,8 @@ class TrajetService {
       data,
     );
 
-    if (trajet.placesDisponibles <= 0) {
+    if (masquerSiComplet &&
+        trajet.placesDisponibles <= 0) {
       return null;
     }
 
@@ -476,8 +570,13 @@ class TrajetService {
 
             for (final doc
                 in snapshot.docs) {
+              // FIX: c'est le trajet du convoyeur lui-même —
+              // il doit rester visible même complet.
               final trajet =
-                  _convertirDocument(doc);
+                  _convertirDocument(
+                doc,
+                masquerSiComplet: false,
+              );
 
               if (trajet != null) {
                 result.add(trajet);
@@ -516,8 +615,13 @@ class TrajetService {
           (snapshot) {
             for (final doc
                 in snapshot.docs) {
+              // FIX: c'est le trajet du convoyeur lui-même —
+              // il doit rester visible même complet.
               final trajet =
-                  _convertirDocument(doc);
+                  _convertirDocument(
+                doc,
+                masquerSiComplet: false,
+              );
 
               if (trajet != null) {
                 return trajet;
@@ -767,6 +871,20 @@ class TrajetService {
           FieldValue.serverTimestamp(),
     });
 
+    // NOUVEAU : historique (bouton manuel "Terminer"). Ici on sait
+    // à coup sûr que l'utilisateur connecté est le propriétaire
+    // (vérifié juste au-dessus), donc pas besoin de vérification
+    // supplémentaire.
+    try {
+      await _historiqueService.enregistrerTrajetTermine(
+        trajetId: trajetId,
+        depart: (data['depart'] ?? '').toString(),
+        destination: (data['destination'] ?? '').toString(),
+      );
+    } catch (_) {
+      // L'historique est secondaire : ne jamais bloquer l'app.
+    }
+
     final reservations =
         await _reservationsCollection
             .where(
@@ -796,6 +914,27 @@ class TrajetService {
       }
 
       await batch.commit();
+
+      // NOUVEAU : notifier chaque passager accepté que le trajet
+      // est terminé. Non bloquant.
+      for (final doc in reservations.docs) {
+        try {
+          final reservationData = doc.data();
+
+          final String convoyeeId =
+              (reservationData['convoyeeId'] ??
+                      reservationData['uidConvoye'] ??
+                      '')
+                  .toString();
+
+          if (convoyeeId.isNotEmpty) {
+            await _notificationService.notifierTrajetTermine(
+              convoyeeId: convoyeeId,
+              trajetId: trajetId,
+            );
+          }
+        } catch (_) {}
+      }
     }
   }
 
@@ -874,6 +1013,28 @@ class TrajetService {
       }
 
       await batch.commit();
+
+      // NOUVEAU : notifier chaque passager (quel que soit son
+      // statut avant annulation) que le trajet est annulé.
+      // Non bloquant.
+      for (final doc in reservations.docs) {
+        try {
+          final reservationData = doc.data();
+
+          final String convoyeeId =
+              (reservationData['convoyeeId'] ??
+                      reservationData['uidConvoye'] ??
+                      '')
+                  .toString();
+
+          if (convoyeeId.isNotEmpty) {
+            await _notificationService.notifierTrajetAnnule(
+              convoyeeId: convoyeeId,
+              trajetId: trajetId,
+            );
+          }
+        } catch (_) {}
+      }
     }
   }
 

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
@@ -214,6 +216,57 @@ class NotificationService {
         return snapshot.docs.length;
       },
     );
+  }
+
+  // ============================================================
+  // NOUVEAU : ÉCOUTER LES NOTIFICATIONS QUI ARRIVENT EN DIRECT
+  // ============================================================
+  //
+  // Contrairement à getMesNotifications()/getNombreNotifications...
+  // qui renvoient TOUT à chaque changement, cette méthode ne
+  // déclenche onNouvelle() QUE pour les documents qui viennent
+  // d'être créés APRÈS le début de l'écoute — jamais pour ceux qui
+  // existaient déjà (sinon un popup système s'afficherait pour de
+  // vieilles notifications à chaque redémarrage de l'app).
+  //
+  // Retourne un StreamSubscription à conserver et annuler
+  // (.cancel()) dans le dispose() de l'appelant.
+
+  StreamSubscription<QuerySnapshot<Map<String, dynamic>>>
+      ecouterNouvellesNotifications({
+    required void Function(String titre, String message) onNouvelle,
+  }) {
+    final User? user = _auth.currentUser;
+
+    bool premierSnapshotTraite = false;
+
+    return _notificationsCollection
+        .where(
+          'userId',
+          isEqualTo: user?.uid ?? '__aucun_utilisateur__',
+        )
+        .snapshots()
+        .listen((snapshot) {
+      if (!premierSnapshotTraite) {
+        // On ignore le tout premier batch : ce sont les
+        // notifications déjà existantes, pas des nouvelles.
+        premierSnapshotTraite = true;
+        return;
+      }
+
+      for (final change in snapshot.docChanges) {
+        if (change.type == DocumentChangeType.added) {
+          final Map<String, dynamic>? data = change.doc.data();
+
+          if (data != null) {
+            onNouvelle(
+              (data['titre'] ?? 'Notification').toString(),
+              (data['message'] ?? '').toString(),
+            );
+          }
+        }
+      }
+    });
   }
 
   // ============================================================

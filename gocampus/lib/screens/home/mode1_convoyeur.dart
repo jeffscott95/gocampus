@@ -7,6 +7,7 @@ import '../../models/reservation_model.dart';
 
 import '../../services/trajet_service.dart';
 import '../../services/reservation_service.dart';
+import '../../utils/photo_helper.dart';
 
 import 'publier_trajet_screen.dart';
 
@@ -1046,22 +1047,26 @@ class _Mode1ConvoyeurState extends State<Mode1Convoyeur> {
         children: [
           Row(
             children: [
-              CircleAvatar(
-                radius: 25,
-                backgroundColor:
-                    colors.primary.withOpacity(0.10),
-                backgroundImage:
-                    reservation.photoConvoyee.isNotEmpty
-                        ? NetworkImage(
-                            reservation.photoConvoyee,
+              Builder(
+                builder: (context) {
+                  final ImageProvider? photoProvider =
+                      buildPhotoProvider(
+                    reservation.photoConvoyee,
+                  );
+
+                  return CircleAvatar(
+                    radius: 25,
+                    backgroundColor:
+                        colors.primary.withOpacity(0.10),
+                    backgroundImage: photoProvider,
+                    child: photoProvider == null
+                        ? Icon(
+                            Icons.person_rounded,
+                            color: colors.primary,
                           )
                         : null,
-                child: reservation.photoConvoyee.isEmpty
-                    ? Icon(
-                        Icons.person_rounded,
-                        color: colors.primary,
-                      )
-                    : null,
+                  );
+                },
               ),
 
               const SizedBox(width: 11),
@@ -1298,22 +1303,26 @@ class _Mode1ConvoyeurState extends State<Mode1Convoyeur> {
       ),
       child: Row(
         children: [
-          CircleAvatar(
-            radius: 23,
-            backgroundColor:
-                colors.primary.withOpacity(0.10),
-            backgroundImage:
-                reservation.photoConvoyee.isNotEmpty
-                    ? NetworkImage(
-                        reservation.photoConvoyee,
+          Builder(
+            builder: (context) {
+              final ImageProvider? photoProvider =
+                  buildPhotoProvider(
+                reservation.photoConvoyee,
+              );
+
+              return CircleAvatar(
+                radius: 23,
+                backgroundColor:
+                    colors.primary.withOpacity(0.10),
+                backgroundImage: photoProvider,
+                child: photoProvider == null
+                    ? Icon(
+                        Icons.person_rounded,
+                        color: colors.primary,
                       )
                     : null,
-            child: reservation.photoConvoyee.isEmpty
-                ? Icon(
-                    Icons.person_rounded,
-                    color: colors.primary,
-                  )
-                : null,
+              );
+            },
           ),
 
           const SizedBox(width: 11),

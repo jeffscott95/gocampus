@@ -1,11 +1,12 @@
-import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
 import '../../../models/user_model.dart';
+import '../../../services/user_service.dart';
+import '../../../utils/photo_helper.dart';
 import 'edit_profile_screen.dart';
 
 class ProfileScreen extends StatefulWidget {
@@ -21,10 +22,19 @@ class ProfileScreen extends StatefulWidget {
 }
 
 class _ProfileScreenState extends State<ProfileScreen> {
-  File? _selectedImage;
+  // FIX: XFile + octets en mémoire au lieu de dart:io File —
+  // File n'est pas implémenté sur Flutter Web.
+  Uint8List? _selectedImageBytes;
   bool _isUploading = false;
 
   final ImagePicker _picker = ImagePicker();
+
+  // FIX: on réutilise UserService au lieu de dupliquer la logique
+  // d'upload ici — garantit le même nom de fichier Storage que
+  // deleteProfilePhoto(), met à jour Firebase Auth (photoURL), et
+  // propage la nouvelle photo vers le trajet/les réservations
+  // actifs de l'utilisateur.
+  final UserService _userService = UserService();
 
   // ============================================================
   // CHOISIR UNE IMAGE
@@ -73,39 +83,34 @@ class _ProfileScreenState extends State<ProfileScreen> {
     try {
       final XFile? pickedFile = await _picker.pickImage(
         source: source,
-        maxWidth: 512,
-        maxHeight: 512,
-        imageQuality: 75,
+        // FIX: compression plus forte, photo stockée en Base64
+        // dans Firestore (limite 1 Mo/document).
+        maxWidth: 400,
+        maxHeight: 400,
+        imageQuality: 60,
       );
 
       if (pickedFile == null) return;
 
+      // FIX: lit les octets via XFile.readAsBytes() (web + mobile)
+      // au lieu de File(path), qui n'existe pas sur Flutter Web.
+      final Uint8List bytes = await pickedFile.readAsBytes();
+
       setState(() {
-        _selectedImage = File(pickedFile.path);
+        _selectedImageBytes = bytes;
         _isUploading = true;
       });
 
-      final storageRef = FirebaseStorage.instance
-          .ref()
-          .child('profile_photos')
-          .child(widget.user.uid)
-          .child('profile.jpg');
-
-      await storageRef.putFile(_selectedImage!);
-      final downloadUrl = await storageRef.getDownloadURL();
-
-      await FirebaseFirestore.instance
-          .collection('users')
-          .doc(widget.user.uid)
-          .update({
-        'photoUrl': downloadUrl,
-      });
+      // FIX: passe par UserService.uploadProfilePhoto() — gère le
+      // bon nom de fichier, Firestore, Firebase Auth ET la
+      // propagation vers les activités actives en un seul appel.
+      await _userService.uploadProfilePhoto(pickedFile);
 
       if (!mounted) return;
 
       setState(() {
         _isUploading = false;
-        _selectedImage = null;
+        _selectedImageBytes = null;
       });
 
       ScaffoldMessenger.of(context).showSnackBar(
@@ -118,11 +123,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
       setState(() {
         _isUploading = false;
+        _selectedImageBytes = null;
       });
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text('Erreur lors de la mise à jour : $e'),
+          content: Text(
+            e.toString().replaceFirst('Exception: ', ''),
+          ),
         ),
       );
     }
@@ -173,11 +181,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
           final String? photoUrl = user.photoUrl;
 
           // Helper local pour la source de l'image de profil
+          // FIX: MemoryImage(bytes) pour la sélection locale, et
+          // buildPhotoProvider() pour la photo déjà enregistrée
+          // (Base64 dans Firestore, plus une URL réseau).
           ImageProvider? profileImageProvider;
-          if (_selectedImage != null) {
-            profileImageProvider = FileImage(_selectedImage!);
-          } else if (photoUrl != null && photoUrl.isNotEmpty) {
-            profileImageProvider = NetworkImage(photoUrl);
+          if (_selectedImageBytes != null) {
+            profileImageProvider = MemoryImage(_selectedImageBytes!);
+          } else {
+            profileImageProvider = buildPhotoProvider(photoUrl);
           }
 
           return SingleChildScrollView(

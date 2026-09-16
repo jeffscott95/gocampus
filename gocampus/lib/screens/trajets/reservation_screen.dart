@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../models/trajet_model.dart';
 import '../../services/reservation_service.dart';
+import '../../utils/photo_helper.dart';
 
 class ReservationScreen extends StatefulWidget {
   final TrajetModel trajet;
@@ -166,19 +167,24 @@ class _ReservationScreenState extends State<ReservationScreen> {
           // ======================================================
           Card(
             child: ListTile(
-              leading: CircleAvatar(
-                child: widget.trajet.photoConducteur.isNotEmpty
-                    ? ClipOval(
-                        child: Image.network(
-                          widget.trajet.photoConducteur,
-                          width: 50,
-                          height: 50,
-                          fit: BoxFit.cover,
-                          errorBuilder: (context, error, stackTrace) =>
-                              const Icon(Icons.person),
-                        ),
-                      )
-                    : const Icon(Icons.person),
+              // FIX: buildPhotoProvider() gère le Base64 stocké
+              // dans Firestore (au lieu d'Image.network(), qui
+              // s'attendait à une vraie URL réseau et échouait
+              // silencieusement sur une chaîne Base64).
+              leading: Builder(
+                builder: (context) {
+                  final ImageProvider? photoProvider =
+                      buildPhotoProvider(
+                    widget.trajet.photoConducteur,
+                  );
+
+                  return CircleAvatar(
+                    backgroundImage: photoProvider,
+                    child: photoProvider == null
+                        ? const Icon(Icons.person)
+                        : null,
+                  );
+                },
               ),
               title: Text(
                 widget.trajet.nomConducteur,

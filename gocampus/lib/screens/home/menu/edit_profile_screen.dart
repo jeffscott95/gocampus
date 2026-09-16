@@ -1,12 +1,13 @@
-import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
 import '../../../models/user_model.dart';
+import '../../../services/user_service.dart';
+import '../../../utils/photo_helper.dart';
 
 class EditProfileScreen extends StatefulWidget {
   final UserModel user;
@@ -24,12 +25,22 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   final _formKey = GlobalKey<FormState>();
   final ImagePicker _imagePicker = ImagePicker();
 
+  // FIX: on réutilise UserService au lieu de dupliquer la logique
+  // d'upload ici — garantit le MÊME nom de fichier Storage que
+  // celui utilisé par UserService.deleteProfilePhoto().
+  final UserService _userService = UserService();
+
   late TextEditingController _nomController;
   late TextEditingController _emailController;
   late TextEditingController _telephoneController;
   late TextEditingController _universiteController;
 
-  File? _selectedImage;
+  // FIX: XFile + les octets en mémoire au lieu de dart:io File,
+  // qui n'est pas implémenté sur Flutter Web ("UnimplementedError"
+  // lors de l'enregistrement depuis un navigateur). XFile et
+  // Uint8List fonctionnent sur toutes les plateformes.
+  XFile? _selectedImage;
+  Uint8List? _selectedImageBytes;
   String? _currentPhotoUrl;
 
   bool _isLoadingData = true;
@@ -106,15 +117,26 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
     try {
       final XFile? image = await _imagePicker.pickImage(
         source: ImageSource.gallery,
-        imageQuality: 85,
-        maxWidth: 1200,
-        maxHeight: 1200,
+        // FIX: compression plus forte car la photo est stockée en
+        // Base64 dans Firestore (limite 1 Mo/document) au lieu de
+        // Firebase Storage — il faut un fichier bien plus léger.
+        imageQuality: 60,
+        maxWidth: 400,
+        maxHeight: 400,
       );
 
       if (image == null || !mounted) return;
 
+      // FIX: lit les octets via XFile.readAsBytes() (fonctionne
+      // sur web et mobile) au lieu de construire un File(path),
+      // qui n'existe pas sur Flutter Web.
+      final Uint8List bytes = await image.readAsBytes();
+
+      if (!mounted) return;
+
       setState(() {
-        _selectedImage = File(image.path);
+        _selectedImage = image;
+        _selectedImageBytes = bytes;
       });
     } catch (e) {
       if (!mounted) return;
@@ -123,32 +145,6 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
         error: true,
       );
     }
-  }
-
-  // ============================================================
-  // UPLOAD PHOTO FIREBASE STORAGE
-  // ============================================================
-
-  Future<String> _uploadProfilePhoto(File imageFile, String uid) async {
-    final Reference storageRef = FirebaseStorage.instance
-        .ref()
-        .child('profile_photos')
-        .child(uid)
-        .child('profile.jpg');
-
-    final SettableMetadata metadata = SettableMetadata(
-      contentType: 'image/jpeg',
-      cacheControl: 'no-cache',
-    );
-
-    final UploadTask uploadTask = storageRef.putFile(imageFile, metadata);
-    final TaskSnapshot snapshot = await uploadTask;
-
-    if (snapshot.state != TaskState.success) {
-      throw Exception('L\'envoi de la photo a échoué.');
-    }
-
-    return await snapshot.ref.getDownloadURL();
   }
 
   // ============================================================
@@ -165,7 +161,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
 
     try {
       final String nom = _nomController.text.trim();
-      final String email = _emailController.text.trim();
+      final String emailSaisi = _emailController.text.trim();
       final String telephone = _telephoneController.text.trim();
       final String universite = _universiteController.text.trim();
 
@@ -177,34 +173,58 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
       String? photoUrl = _currentPhotoUrl;
 
       // 1. Upload de la photo dans Firebase Storage
+      //    FIX: réutilise UserService.uploadProfilePhoto() — même
+      //    nom de fichier que deleteProfilePhoto(), Firestore et
+      //    Firebase Auth (photoURL) déjà mis à jour à l'intérieur.
       if (_selectedImage != null) {
         setState(() {
           _isUploadingPhoto = true;
         });
 
-        photoUrl = await _uploadProfilePhoto(_selectedImage!, currentUser.uid);
-        await currentUser.updatePhotoURL(photoUrl);
+        photoUrl = await _userService.uploadProfilePhoto(_selectedImage!);
       }
 
-      // 2. Mise à jour groupée dans Firestore
+      // 2. Email : FIX — tant que le changement d'email n'est pas
+      //    confirmé côté Firebase Auth (l'utilisateur doit cliquer
+      //    le lien reçu par mail), Firestore garde l'email ACTUEL
+      //    et vérifié, pas le nouveau en attente. Avant, Firestore
+      //    affichait déjà le nouvel email même si l'utilisateur ne
+      //    cliquait jamais sur le lien de confirmation — les deux
+      //    systèmes restaient alors durablement désynchronisés.
+      final String emailActuel = currentUser.email ?? emailSaisi;
+      bool emailVerificationSent = false;
+
+      if (emailActuel != emailSaisi) {
+        try {
+          await currentUser.verifyBeforeUpdateEmail(emailSaisi);
+          emailVerificationSent = true;
+        } on FirebaseAuthException catch (e) {
+          if (!mounted) return;
+          String message = 'Erreur Auth : ${e.message}';
+          if (e.code == 'requires-recent-login') {
+            message =
+                'Veuillez vous reconnecter avant de modifier votre email.';
+          }
+          _showMessage(message, error: true);
+          return;
+        }
+      }
+
+      final String emailAEcrire =
+          emailVerificationSent ? emailActuel : emailSaisi;
+
+      // 3. Mise à jour groupée dans Firestore
       await FirebaseFirestore.instance
           .collection('users')
           .doc(currentUser.uid)
           .update({
         'nom': nom,
-        'email': email,
+        'email': emailAEcrire,
         'telephone': telephone,
         'universite': universite,
         'photoUrl': photoUrl,
         'updatedAt': FieldValue.serverTimestamp(),
       });
-
-      // 3. Modification de l'email dans Firebase Auth si nécessaire
-      bool emailVerificationSent = false;
-      if (currentUser.email != email) {
-        await currentUser.verifyBeforeUpdateEmail(email);
-        emailVerificationSent = true;
-      }
 
       if (!mounted) return;
 
@@ -214,7 +234,8 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
 
       if (emailVerificationSent) {
         successMessage +=
-            '\nUn e-mail de confirmation a été envoyé à $email.';
+            '\nUn e-mail de confirmation a été envoyé à $emailSaisi. '
+            'Votre email actuel reste actif jusqu\'à confirmation.';
       }
 
       _showMessage(successMessage);
@@ -487,17 +508,25 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   // ============================================================
 
   Widget _buildProfilePhoto() {
-    if (_selectedImage != null) {
+    // FIX: MemoryImage(bytes) au lieu de FileImage(File), pour
+    // fonctionner aussi sur Flutter Web.
+    if (_selectedImageBytes != null) {
       return CircleAvatar(
         radius: 65,
-        backgroundImage: FileImage(_selectedImage!),
+        backgroundImage: MemoryImage(_selectedImageBytes!),
       );
     }
 
-    if (_currentPhotoUrl != null && _currentPhotoUrl!.trim().isNotEmpty) {
+    // FIX: la photo enregistrée est maintenant un Base64, pas une
+    // URL réseau — on passe par buildPhotoProvider() qui gère les
+    // deux cas.
+    final ImageProvider? photoProvider =
+        buildPhotoProvider(_currentPhotoUrl);
+
+    if (photoProvider != null) {
       return CircleAvatar(
         radius: 65,
-        backgroundImage: NetworkImage(_currentPhotoUrl!),
+        backgroundImage: photoProvider,
         onBackgroundImageError: (_, __) {},
       );
     }

@@ -1,69 +1,18 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 class NotificationModel {
-  // ============================================================
-  // IDENTIFIANT
-  // ============================================================
-
+ 
   final String id;
-
-  // ============================================================
-  // DESTINATAIRE
-  // ============================================================
-
   final String userId;
-
-  // ============================================================
-  // CONTENU
-  // ============================================================
-
   final String titre;
   final String message;
-
-  // ============================================================
-  // TYPE DE NOTIFICATION
-  // ============================================================
-
-  /*
-    Valeurs possibles :
-
-    reservation
-    reservation_validee
-    reservation_rejetee
-    reservation_annulee
-
-    trajet
-    trajet_annule
-    trajet_termine
-
-    systeme
-    information
-  */
-
   final String type;
-
-  // ============================================================
-  // INFORMATIONS OPTIONNELLES
-  // ============================================================
-
   final String? trajetId;
   final String? reservationId;
-
-  // ============================================================
-  // ÉTAT
-  // ============================================================
-
   final bool lue;
-
-  // ============================================================
-  // DATE
-  // ============================================================
-
   final DateTime dateCreation;
 
-  // ============================================================
-  // CONSTRUCTEUR
-  // ============================================================
+ 
 
   const NotificationModel({
     required this.id,

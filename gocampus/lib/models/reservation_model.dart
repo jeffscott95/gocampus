@@ -1,52 +1,21 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 class ReservationModel {
-  // ============================================================
-  // IDENTIFIANTS
-  // ============================================================
-
+  
   final String id;
   final String convoyeeId;
   final String convoyeurId;
   final String trajetId;
-
-  // ============================================================
-  // INFORMATIONS CONVOYÉ
-  // ============================================================
-
   final String nomConvoyee;
   final String telephoneConvoyee;
   final String photoConvoyee;
-
-  // ============================================================
-  // INFORMATIONS TRAJET
-  // ============================================================
-
   final String depart;
   final String destination;
-
   final DateTime dateDepart;
   final String heureDepart;
-
-  // ============================================================
-  // RÉSERVATION
-  // ============================================================
-
   final int nombrePlaces;
   final double montant;
-
-  /*
-    STATUTS UTILISÉS DANS L'APPLICATION :
-
-    en_attente
-    acceptee
-    rejetee
-    annulee
-    terminee
-  */
-
   final String statut;
-
   final DateTime dateCreation;
 
   // ============================================================

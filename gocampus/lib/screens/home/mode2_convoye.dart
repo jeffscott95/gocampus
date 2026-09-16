@@ -8,6 +8,7 @@ import '../../models/reservation_model.dart';
 
 import '../../services/trajet_service.dart';
 import '../../services/reservation_service.dart';
+import '../../utils/photo_helper.dart';
 
 import '../trajets/reservation_screen.dart';
 
@@ -882,12 +883,14 @@ const SizedBox(height: 30),
             reservations.where(
           (reservation) {
 
+            // FIX: les réservations "terminee" ne s'affichent
+            // plus ici — comme pour "Mon trajet en cours" côté
+            // convoyeur, un trajet terminé disparaît de l'écran
+            // actif (elles resteront visibles dans l'Historique).
             return reservation.statut ==
                     'en_attente' ||
                 reservation.statut ==
-                    'acceptee' ||
-                reservation.statut ==
-                    'terminee';
+                    'acceptee';
           },
         ).toList();
 
@@ -1176,27 +1179,25 @@ const SizedBox(height: 30),
           Row(
             children: [
 
-              CircleAvatar(
-                radius: 27,
+              Builder(
+                builder: (context) {
+                  final ImageProvider? photoProvider =
+                      buildPhotoProvider(
+                    trajet.photoConducteur,
+                  );
 
-                backgroundImage:
-                    trajet.photoConducteur
-                            .isNotEmpty
-                        ? NetworkImage(
-                            trajet.photoConducteur,
-                          )
-                        : null,
-
-                child:
-                    trajet.photoConducteur
-                            .isEmpty
+                  return CircleAvatar(
+                    radius: 27,
+                    backgroundImage: photoProvider,
+                    child: photoProvider == null
                         ? Icon(
                             Icons.person,
                             size: 28,
-                            color:
-                                colors.primary,
+                            color: colors.primary,
                           )
                         : null,
+                  );
+                },
               ),
 
               const SizedBox(width: 12),
@@ -1660,29 +1661,24 @@ const SizedBox(height: 30),
           Row(
             children: [
 
-              CircleAvatar(
-                radius: 23,
+              Builder(
+                builder: (context) {
+                  final ImageProvider? photoProvider =
+                      buildPhotoProvider(
+                    reservation.photoConvoyee,
+                  );
 
-                backgroundImage:
-                    reservation
-                            .photoConvoyee
-                            .isNotEmpty
-                        ? NetworkImage(
-                            reservation
-                                .photoConvoyee,
-                          )
-                        : null,
-
-                child:
-                    reservation
-                            .photoConvoyee
-                            .isEmpty
+                  return CircleAvatar(
+                    radius: 23,
+                    backgroundImage: photoProvider,
+                    child: photoProvider == null
                         ? Icon(
                             Icons.person,
-                            color:
-                                colors.primary,
+                            color: colors.primary,
                           )
                         : null,
+                  );
+                },
               ),
 
               const SizedBox(width: 10),

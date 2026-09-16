@@ -1,7 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../../../models/user_model.dart';
 import '../../../services/user_service.dart';
+import '../../../services/notification_service.dart';
+import '../../../services/local_notification_service.dart';
+import '../../../utils/photo_helper.dart';
 
 import '../menu/aide_screen.dart';
 import '../menu/apropos_screen.dart';
@@ -29,7 +34,40 @@ class MainLayout extends StatefulWidget {
 
 class _MainLayoutState extends State<MainLayout> {
   final UserService _userService = UserService();
+
+  // NOUVEAU : service de notifications, pour le badge de compteur.
+  final NotificationService _notificationService = NotificationService();
+
+  // NOUVEAU : écoute des nouvelles notifications pour déclencher
+  // un popup système (notification locale). MainLayout reste monté
+  // tant que l'utilisateur navigue dans l'app, c'est donc l'endroit
+  // le plus fiable pour garder cette écoute active.
+  StreamSubscription<dynamic>? _notifSubscription;
+
   bool _showModeMenu = false;
+
+  @override
+  void initState() {
+    super.initState();
+
+    LocalNotificationService.initialiser();
+
+    _notifSubscription =
+        _notificationService.ecouterNouvellesNotifications(
+      onNouvelle: (titre, message) {
+        LocalNotificationService.afficher(
+          titre: titre,
+          message: message,
+        );
+      },
+    );
+  }
+
+  @override
+  void dispose() {
+    _notifSubscription?.cancel();
+    super.dispose();
+  }
 
   void _onTabSelected(int index) {
     setState(() {
@@ -73,6 +111,67 @@ class _MainLayoutState extends State<MainLayout> {
     );
   }
 
+  // ============================================================
+  // NOUVEAU : BADGE DE NOTIFICATIONS NON LUES
+  // ============================================================
+  //
+  // Enveloppe une icône avec un petit badge rouge affichant le
+  // nombre de notifications non lues (rien si 0).
+
+  Widget _badgeNotifications({
+    required Widget enfant,
+  }) {
+    return StreamBuilder<int>(
+      stream: _notificationService.getNombreNotificationsNonLues(),
+      builder: (context, snapshot) {
+        final int nombre = snapshot.data ?? 0;
+
+        if (nombre <= 0) {
+          return enfant;
+        }
+
+        return Stack(
+          clipBehavior: Clip.none,
+          children: [
+            enfant,
+            Positioned(
+              right: 0,
+              top: 0,
+              child: Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 5,
+                  vertical: 1,
+                ),
+                constraints: const BoxConstraints(
+                  minWidth: 16,
+                  minHeight: 16,
+                ),
+                decoration: BoxDecoration(
+                  color: Colors.red,
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(
+                    color: Theme.of(context).scaffoldBackgroundColor,
+                    width: 1.5,
+                  ),
+                ),
+                child: Center(
+                  child: Text(
+                    nombre > 9 ? '9+' : '$nombre',
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 9,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        );
+      },
+    );
+  }
+
   Widget _buildTopBar(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
 
@@ -109,10 +208,13 @@ class _MainLayoutState extends State<MainLayout> {
                 ),
               ),
             ),
-            IconButton(
-              onPressed: () => _onTabSelected(3),
-              icon: const Icon(Icons.notifications_none_rounded),
-              tooltip: 'Notifications',
+            // NOUVEAU : badge sur la cloche de la barre du haut.
+            _badgeNotifications(
+              enfant: IconButton(
+                onPressed: () => _onTabSelected(3),
+                icon: const Icon(Icons.notifications_none_rounded),
+                tooltip: 'Notifications',
+              ),
             ),
           ],
         ),
@@ -122,60 +224,88 @@ class _MainLayoutState extends State<MainLayout> {
 
   Widget _buildDrawer(BuildContext context, UserModel user) {
     final colors = Theme.of(context).colorScheme;
-    final photoUrl = user.photoUrl;
 
     return Drawer(
       width: MediaQuery.of(context).size.width * 0.82,
       child: SafeArea(
         child: Column(
           children: [
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.fromLTRB(20, 25, 20, 20),
-              decoration: BoxDecoration(
-                color: colors.primary.withOpacity(0.08),
-                border: Border(
-                  bottom: BorderSide(
-                    color: colors.onSurface.withOpacity(0.08),
-                  ),
-                ),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  CircleAvatar(
-                    radius: 34,
-                    backgroundColor: colors.primary.withOpacity(0.15),
-                    backgroundImage: (photoUrl != null && photoUrl.isNotEmpty)
-                        ? NetworkImage(photoUrl)
-                        : null,
-                    child: (photoUrl == null || photoUrl.isEmpty)
-                        ? Icon(
-                            Icons.person_rounded,
-                            size: 38,
-                            color: colors.primary,
-                          )
-                        : null,
-                  ),
-                  const SizedBox(height: 12),
-                  Text(
-                    user.nom.isEmpty ? 'Utilisateur' : user.nom,
-                    style: const TextStyle(
-                      fontSize: 18,
-                      fontWeight: FontWeight.bold,
+            // FIX: la photo (et le nom/email, au même endroit) sont
+            // maintenant lues depuis un StreamBuilder en temps réel
+            // au lieu de "user.photoUrl" figé au moment où
+            // MainLayout a été construit. Avant, changer sa photo
+            // depuis ProfileScreen ne se répercutait pas ici tant
+            // que le widget parent ne repassait pas un UserModel
+            // frais.
+            StreamBuilder<UserModel?>(
+              stream: _userService.currentUserStream(),
+              builder: (context, snapshot) {
+                final UserModel utilisateurAffiche =
+                    snapshot.data ?? user;
+
+                final String? photoUrl =
+                    utilisateurAffiche.photoUrl;
+
+                return Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.fromLTRB(20, 25, 20, 20),
+                  decoration: BoxDecoration(
+                    color: colors.primary.withOpacity(0.08),
+                    border: Border(
+                      bottom: BorderSide(
+                        color: colors.onSurface.withOpacity(0.08),
+                      ),
                     ),
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    user.email,
-                    style: TextStyle(
-                      fontSize: 12,
-                      color: colors.onSurface.withOpacity(0.55),
-                    ),
-                    overflow: TextOverflow.ellipsis,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Builder(
+                        builder: (context) {
+                          // FIX: buildPhotoProvider() gère le
+                          // Base64 (Firestore) et les anciennes
+                          // URL réseau.
+                          final ImageProvider? photoProvider =
+                              buildPhotoProvider(photoUrl);
+
+                          return CircleAvatar(
+                            radius: 34,
+                            backgroundColor:
+                                colors.primary.withOpacity(0.15),
+                            backgroundImage: photoProvider,
+                            child: photoProvider == null
+                                ? Icon(
+                                    Icons.person_rounded,
+                                    size: 38,
+                                    color: colors.primary,
+                                  )
+                                : null,
+                          );
+                        },
+                      ),
+                      const SizedBox(height: 12),
+                      Text(
+                        utilisateurAffiche.nom.isEmpty
+                            ? 'Utilisateur'
+                            : utilisateurAffiche.nom,
+                        style: const TextStyle(
+                          fontSize: 18,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        utilisateurAffiche.email,
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: colors.onSurface.withOpacity(0.55),
+                        ),
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ],
                   ),
-                ],
-              ),
+                );
+              },
             ),
             Expanded(
               child: ListView(
@@ -350,7 +480,8 @@ class _MainLayoutState extends State<MainLayout> {
               child: _modeButton(context, user),
             ),
             Expanded(
-              child: _bottomItem(
+              // NOUVEAU : badge sur la cloche de la barre du bas.
+              child: _bottomItemAvecBadge(
                 context,
                 icon: Icons.notifications_none_rounded,
                 label: 'Notifications',
@@ -522,15 +653,11 @@ class _MainLayoutState extends State<MainLayout> {
   }
 
   Future<void> _changeMode(UserModel currentUser, String newMode) async {
-    if (currentUser.modeActuel == newMode) {
-      setState(() {
-        _showModeMenu = false;
-      });
-      return;
-    }
-
     try {
-      await _userService.changeMode(newMode);
+      // Change le mode uniquement si nécessaire
+      if (currentUser.modeActuel != newMode) {
+        await _userService.changeMode(newMode);
+      }
 
       if (!mounted) return;
 
@@ -538,6 +665,8 @@ class _MainLayoutState extends State<MainLayout> {
         _showModeMenu = false;
       });
 
+      // Navigue toujours vers la page du mode sélectionné,
+      // même si ce mode est déjà actif.
       _onTabSelected(2);
     } catch (e) {
       if (!mounted) return;
@@ -579,6 +708,61 @@ class _MainLayoutState extends State<MainLayout> {
               color: selected
                   ? colors.primary
                   : colors.onSurface.withOpacity(0.55),
+            ),
+          ),
+          const SizedBox(height: 2),
+          Text(
+            label,
+            style: TextStyle(
+              fontSize: 9.5,
+              fontWeight: selected ? FontWeight.bold : FontWeight.normal,
+              color: selected
+                  ? colors.primary
+                  : colors.onSurface.withOpacity(0.55),
+            ),
+            overflow: TextOverflow.ellipsis,
+          ),
+        ],
+      ),
+    );
+  }
+
+  // NOUVEAU : variante de _bottomItem avec badge, réservée à
+  // l'onglet Notifications.
+  Widget _bottomItemAvecBadge(
+    BuildContext context, {
+    required IconData icon,
+    required String label,
+    required bool selected,
+    required VoidCallback onTap,
+  }) {
+    final colors = Theme.of(context).colorScheme;
+
+    return InkWell(
+      onTap: onTap,
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          _badgeNotifications(
+            enfant: AnimatedContainer(
+              duration: const Duration(milliseconds: 200),
+              padding: const EdgeInsets.symmetric(
+                horizontal: 11,
+                vertical: 5,
+              ),
+              decoration: BoxDecoration(
+                color: selected
+                    ? colors.primary.withOpacity(0.10)
+                    : Colors.transparent,
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child: Icon(
+                icon,
+                size: 22,
+                color: selected
+                    ? colors.primary
+                    : colors.onSurface.withOpacity(0.55),
+              ),
             ),
           ),
           const SizedBox(height: 2),

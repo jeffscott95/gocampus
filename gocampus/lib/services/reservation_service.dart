@@ -2,10 +2,15 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 import '../models/reservation_model.dart';
+import 'notification_service.dart';
 
 class ReservationService {
   final FirebaseFirestore _firestore =
       FirebaseFirestore.instance;
+
+  // NOUVEAU : pour déclencher les notifications aux bons moments.
+  final NotificationService _notificationService =
+      NotificationService();
 
   final FirebaseAuth _auth =
       FirebaseAuth.instance;
@@ -117,6 +122,11 @@ class ReservationService {
   // TRAJET TERMINÉ
   // ============================================================
 
+  // NOUVEAU : même règle que dans TrajetService — un trajet
+  // expire aussi 24h après sa publication, même si son heure de
+  // départ n'est pas encore passée.
+  static const Duration _dureeVieMax = Duration(hours: 24);
+
   bool _trajetEstTermine(
     Map<String, dynamic> data,
   ) {
@@ -131,6 +141,16 @@ class ReservationService {
         statut == 'terminé' ||
         statut == 'annule' ||
         statut == 'annulé') {
+      return true;
+    }
+
+    final DateTime? creation =
+        _convertirDate(data['dateCreation']);
+
+    if (creation != null &&
+        DateTime.now().isAfter(
+          creation.add(_dureeVieMax),
+        )) {
       return true;
     }
 
@@ -404,6 +424,20 @@ class ReservationService {
 
     await reservationRef.set(data);
 
+    // NOUVEAU : notifier le convoyeur qu'une nouvelle demande
+    // vient d'arriver. Non bloquant : si ça échoue, la réservation
+    // reste valide, on ne pénalise pas l'utilisateur pour un
+    // problème de notification.
+    try {
+      await _notificationService.notifierNouvelleReservation(
+        convoyeurId: uidConducteur,
+        nomConvoyee: (userData['nom'] ?? '').toString(),
+        trajetId: trajetId,
+        reservationId: reservationRef.id,
+        nombrePlaces: nombrePlaces,
+      );
+    } catch (_) {}
+
     return reservationRef.id;
   }
 
@@ -411,82 +445,83 @@ class ReservationService {
   // DEMANDES DU CONVOYEUR
   // ============================================================
 
- Stream<List<ReservationModel>> getDemandesTrajet(
-  String trajetId,
-) {
-  final User? user = _currentUser;
+  Stream<List<ReservationModel>> getDemandesTrajet(
+    String trajetId,
+  ) {
+    final User? user = _currentUser;
 
-  if (user == null) {
-    return Stream.value([]);
+    if (user == null) {
+      return Stream.value([]);
+    }
+
+    return _reservationsCollection
+        .where(
+          'trajetId',
+          isEqualTo: trajetId,
+        )
+        .where(
+          'convoyeurId',
+          isEqualTo: user.uid,
+        )
+        .where(
+          'statut',
+          isEqualTo: 'en_attente',
+        )
+        .snapshots()
+        .map(
+      (snapshot) {
+        return snapshot.docs
+            .map(
+              (doc) => ReservationModel.fromMap(
+                doc.id,
+                doc.data(),
+              ),
+            )
+            .toList();
+      },
+    );
   }
 
-  return _reservationsCollection
-      .where(
-        'trajetId',
-        isEqualTo: trajetId,
-      )
-      .where(
-        'convoyeurId',
-        isEqualTo: user.uid,
-      )
-      .where(
-        'statut',
-        isEqualTo: 'en_attente',
-      )
-      .snapshots()
-      .map(
-    (snapshot) {
-      return snapshot.docs
-          .map(
-            (doc) => ReservationModel.fromMap(
-              doc.id,
-              doc.data(),
-            ),
-          )
-          .toList();
-    },
-  );
-}
   // ============================================================
   // RÉSERVATIONS VALIDÉES
   // ============================================================
 
-     Stream<List<ReservationModel>> getReservationsValidees(
-  String trajetId,
-) {
-  final User? user = _currentUser;
+  Stream<List<ReservationModel>> getReservationsValidees(
+    String trajetId,
+  ) {
+    final User? user = _currentUser;
 
-  if (user == null) {
-    return Stream.value([]);
+    if (user == null) {
+      return Stream.value([]);
+    }
+
+    return _reservationsCollection
+        .where(
+          'trajetId',
+          isEqualTo: trajetId,
+        )
+        .where(
+          'convoyeurId',
+          isEqualTo: user.uid,
+        )
+        .where(
+          'statut',
+          isEqualTo: 'acceptee',
+        )
+        .snapshots()
+        .map(
+      (snapshot) {
+        return snapshot.docs
+            .map(
+              (doc) => ReservationModel.fromMap(
+                doc.id,
+                doc.data(),
+              ),
+            )
+            .toList();
+      },
+    );
   }
-
-  return _reservationsCollection
-      .where(
-        'trajetId',
-        isEqualTo: trajetId,
-      )
-      .where(
-        'convoyeurId',
-        isEqualTo: user.uid,
-      )
-      .where(
-        'statut',
-        isEqualTo: 'acceptee',
-      )
-      .snapshots()
-      .map(
-    (snapshot) {
-      return snapshot.docs
-          .map(
-            (doc) => ReservationModel.fromMap(
-              doc.id,
-              doc.data(),
-            ),
-          )
-          .toList();
-    },
-  );
-}
 
   // ============================================================
   // MES RÉSERVATIONS
@@ -579,87 +614,115 @@ class ReservationService {
         _reservationsCollection
             .doc(reservationId);
 
-    final DocumentSnapshot<
-            Map<String, dynamic>>
-        reservationSnapshot =
-        await reservationRef.get();
-
-    if (!reservationSnapshot.exists) {
-      throw Exception(
-        'Réservation introuvable.',
-      );
-    }
-
-    final Map<String, dynamic>?
-        reservationData =
-        reservationSnapshot.data();
-
-    if (reservationData == null) {
-      throw Exception(
-        'Données de réservation introuvables.',
-      );
-    }
-
-    // ==========================================================
-    // VÉRIFIER LE CONVOYEUR
-    // ==========================================================
-
-    final String convoyeurId =
-        (reservationData['convoyeurId'] ??
-                reservationData['uidConducteur'] ??
-                '')
-            .toString();
-
-    if (convoyeurId != user.uid) {
-      throw Exception(
-        'Vous ne pouvez pas accepter cette demande.',
-      );
-    }
-
-    // ==========================================================
-    // VÉRIFIER LE STATUT
-    // ==========================================================
-
-    final String statut =
-        (reservationData['statut'] ?? '')
-            .toString()
-            .toLowerCase()
-            .trim();
-
-    if (statut != 'en_attente') {
-      throw Exception(
-        'Cette réservation a déjà été traitée.',
-      );
-    }
-
-    // ==========================================================
-    // TRAJET
-    // ==========================================================
-
-    final String trajetId =
-        (reservationData['trajetId'] ?? '')
-            .toString();
-
-    if (trajetId.isEmpty) {
-      throw Exception(
-        'Identifiant du trajet manquant.',
-      );
-    }
-
-    final DocumentReference<
-            Map<String, dynamic>>
-        trajetRef =
-        _trajetsCollection.doc(trajetId);
+    // NOUVEAU : capturées pendant la transaction, utilisées après
+    // pour déclencher la notification (on ne fait pas d'écriture
+    // "hors transaction" comme une notification À L'INTÉRIEUR de
+    // la transaction elle-même).
+    String convoyeeIdPourNotif = '';
+    String trajetIdPourNotif = '';
 
     // ==========================================================
     // TRANSACTION FIRESTORE
     // ==========================================================
+    //
+    // FIX: la réservation ET le trajet sont maintenant TOUS LES
+    // DEUX lus à l'intérieur de la transaction (via transaction.get),
+    // au lieu de lire la réservation en dehors puis seulement le
+    // trajet dedans. Avant, deux appels à validerReservation() très
+    // rapprochés (double-tap, ou deux appareils) pouvaient tous les
+    // deux passer la vérification "statut == en_attente" avant que
+    // l'un des deux n'écrive, risquant d'accepter deux fois la même
+    // demande. Toutes les lectures étant maintenant dans la
+    // transaction, Firestore garantit qu'elles sont cohérentes avec
+    // les écritures.
 
     await _firestore.runTransaction(
       (transaction) async {
-        // IMPORTANT :
-        // Toutes les lectures doivent être faites
-        // avant les écritures.
+        // ======================================================
+        // LECTURE RÉSERVATION
+        // ======================================================
+
+        final DocumentSnapshot<
+                Map<String, dynamic>>
+            reservationSnapshot =
+            await transaction.get(
+          reservationRef,
+        );
+
+        if (!reservationSnapshot.exists) {
+          throw Exception(
+            'Réservation introuvable.',
+          );
+        }
+
+        final Map<String, dynamic>?
+            reservationData =
+            reservationSnapshot.data();
+
+        if (reservationData == null) {
+          throw Exception(
+            'Données de réservation introuvables.',
+          );
+        }
+
+        // ======================================================
+        // VÉRIFIER LE CONVOYEUR
+        // ======================================================
+
+        final String convoyeurId =
+            (reservationData['convoyeurId'] ??
+                    reservationData['uidConducteur'] ??
+                    '')
+                .toString();
+
+        if (convoyeurId != user.uid) {
+          throw Exception(
+            'Vous ne pouvez pas accepter cette demande.',
+          );
+        }
+
+        // ======================================================
+        // VÉRIFIER LE STATUT
+        // ======================================================
+
+        final String statut =
+            (reservationData['statut'] ?? '')
+                .toString()
+                .toLowerCase()
+                .trim();
+
+        if (statut != 'en_attente') {
+          throw Exception(
+            'Cette réservation a déjà été traitée.',
+          );
+        }
+
+        // ======================================================
+        // TRAJET
+        // ======================================================
+
+        final String trajetId =
+            (reservationData['trajetId'] ?? '')
+                .toString();
+
+        if (trajetId.isEmpty) {
+          throw Exception(
+            'Identifiant du trajet manquant.',
+          );
+        }
+
+        // NOUVEAU : capture pour la notification post-transaction.
+        convoyeeIdPourNotif =
+            (reservationData['convoyeeId'] ??
+                    reservationData['uidConvoye'] ??
+                    '')
+                .toString();
+        trajetIdPourNotif = trajetId;
+
+        final DocumentReference<
+                Map<String, dynamic>>
+            trajetRef =
+            _trajetsCollection.doc(trajetId);
 
         final DocumentSnapshot<
                 Map<String, dynamic>>
@@ -772,6 +835,18 @@ class ReservationService {
         );
       },
     );
+
+    // NOUVEAU : notifier le convoyé après confirmation de la
+    // transaction. Non bloquant.
+    if (convoyeeIdPourNotif.isNotEmpty) {
+      try {
+        await _notificationService.notifierReservationValidee(
+          convoyeeId: convoyeeIdPourNotif,
+          trajetId: trajetIdPourNotif,
+          reservationId: reservationId,
+        );
+      } catch (_) {}
+    }
   }
 
   // ============================================================
@@ -856,6 +931,26 @@ class ReservationService {
       'dateRejet':
           FieldValue.serverTimestamp(),
     });
+
+    // NOUVEAU : notifier le convoyé du rejet. Non bloquant.
+    try {
+      final String convoyeeId =
+          (data['convoyeeId'] ??
+                  data['uidConvoye'] ??
+                  '')
+              .toString();
+
+      final String trajetId =
+          (data['trajetId'] ?? '').toString();
+
+      if (convoyeeId.isNotEmpty) {
+        await _notificationService.notifierReservationRejetee(
+          convoyeeId: convoyeeId,
+          trajetId: trajetId,
+          reservationId: reservationId,
+        );
+      }
+    } catch (_) {}
   }
 
   // ============================================================
@@ -988,6 +1083,28 @@ class ReservationService {
           transaction.delete(ref);
         },
       );
+
+      // NOUVEAU : notifier le convoyeur que le convoyé a annulé.
+      // Non bloquant.
+      try {
+        final String convoyeurId =
+            (data['convoyeurId'] ??
+                    data['uidConducteur'] ??
+                    '')
+                .toString();
+
+        final String nomConvoyee =
+            (data['nomConvoyee'] ?? '').toString();
+
+        if (convoyeurId.isNotEmpty) {
+          await _notificationService.notifierReservationAnnulee(
+            convoyeurId: convoyeurId,
+            nomConvoyee: nomConvoyee,
+            trajetId: trajetId,
+            reservationId: reservationId,
+          );
+        }
+      } catch (_) {}
 
       return;
     }

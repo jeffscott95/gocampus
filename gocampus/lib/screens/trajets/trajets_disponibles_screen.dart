@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 import '../../models/trajet_model.dart';
 import '../../services/trajet_service.dart';
+import '../../utils/photo_helper.dart';
 import 'reservation_screen.dart';
 
 class TrajetsDisponiblesScreen extends StatefulWidget {
@@ -222,14 +223,19 @@ class _TrajetsDisponiblesScreenState
           // CONDUCTEUR
           Row(
             children: [
-              CircleAvatar(
-                radius: 22,
-                backgroundImage: trajet.photoConducteur.isNotEmpty
-                    ? NetworkImage(trajet.photoConducteur)
-                    : null,
-                child: trajet.photoConducteur.isEmpty
-                    ? const Icon(Icons.person)
-                    : null,
+              Builder(
+                builder: (context) {
+                  final ImageProvider? photoProvider =
+                      buildPhotoProvider(trajet.photoConducteur);
+
+                  return CircleAvatar(
+                    radius: 22,
+                    backgroundImage: photoProvider,
+                    child: photoProvider == null
+                        ? const Icon(Icons.person)
+                        : null,
+                  );
+                },
               ),
               const SizedBox(width: 12),
               Expanded(

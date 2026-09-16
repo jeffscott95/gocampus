@@ -1,0 +1,2082 @@
+{
+  "timestamp": "2026-09-15T09:37:34.336Z",
+  "violations": [
+    {
+      "file": "lib/screens/auth/auth_screen.dart",
+      "line": 391,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/auth_screen.dart",
+      "line": 517,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/auth_screen.dart",
+      "line": 879,
+      "rule": "deprecated_member_use",
+      "message": "'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/auth_screen.dart",
+      "line": 968,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 240,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 268,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 282,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 285,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 307,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 369,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 385,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/email_verification_screen.dart",
+      "line": 411,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/auth/registration_screen.dart",
+      "line": 579,
+      "rule": "deprecated_member_use",
+      "message": "'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/description/description.dart",
+      "line": 144,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/description/description.dart",
+      "line": 153,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/description/description.dart",
+      "line": 162,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/description/description.dart",
+      "line": 225,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 415,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 506,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 526,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 557,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 558,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 603,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 615,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 627,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 630,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 650,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 674,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 677,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 983,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 995,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 996,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1001,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1007,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1023,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1048,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1053,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1082,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1099,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1121,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1124,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1129,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1150,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1171,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1226,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1227,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1231,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1261,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1282,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1291,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1302,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1322,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1323,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1325,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1335,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 1364,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/dashboard_screen.dart",
+      "line": 145,
+      "rule": "control_flow_in_finally",
+      "message": "Use of 'return' in a 'finally' clause.\nTry restructuring the code.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 168,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 316,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 325,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 357,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 367,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 393,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 421,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 451,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 513,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 531,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 547,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 555,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 584,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 592,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 616,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 631,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/historique_screen.dart",
+      "line": 654,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 187,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 253,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 256,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 274,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 301,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 403,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 422,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 430,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 448,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 453,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 529,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 572,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 576,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 627,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 630,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 638,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 646,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 701,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 710,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 721,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 755,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 764,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 776,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/layout/main_layout.dart",
+      "line": 246,
+      "rule": "unnecessary_nullable_for_final_variable_declarations",
+      "message": "Type could be non-nullable.\nTry changing the type to be non-nullable.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 97,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 148,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 175,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 176,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 179,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 209,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 239,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 262,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 282,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 286,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 295,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 296,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/aide_screen.dart",
+      "line": 304,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/apropos_screen.dart",
+      "line": 67,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/apropos_screen.dart",
+      "line": 109,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/apropos_screen.dart",
+      "line": 189,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/apropos_screen.dart",
+      "line": 214,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/apropos_screen.dart",
+      "line": 233,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/commentaire_screen.dart",
+      "line": 108,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/edit_profile_screen.dart",
+      "line": 323,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/edit_profile_screen.dart",
+      "line": 480,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/edit_profile_screen.dart",
+      "line": 493,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/edit_profile_screen.dart",
+      "line": 530,
+      "rule": "unnecessary_underscores",
+      "message": "Unnecessary use of multiple underscores.\nTry using '_'.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/evaluation_screen.dart",
+      "line": 108,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/evaluation_screen.dart",
+      "line": 162,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/profile_screen.dart",
+      "line": 208,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/profile_screen.dart",
+      "line": 270,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/profile_screen.dart",
+      "line": 379,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/menu/profile_screen.dart",
+      "line": 181,
+      "rule": "unnecessary_nullable_for_final_variable_declarations",
+      "message": "Type could be non-nullable.\nTry changing the type to be non-nullable.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 451,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 459,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 496,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 509,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 537,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 540,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 550,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 587,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 598,
+      "rule": "deprecated_member_use",
+      "message": "'activeColor' is deprecated and shouldn't be used. Use activeThumbColor or activeTrackColor instead. This feature was deprecated after v3.31.0-2.0.pre.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 640,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 642,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 669,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 673,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 694,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 724,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 761,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 777,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 798,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 933,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 942,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1040,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1043,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1060,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1098,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1113,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1127,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1173,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1181,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1189,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1197,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1232,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1301,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1316,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1354,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1380,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1392,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1433,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1463,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1526,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1549,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1585,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1594,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1614,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1621,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1630,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1650,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1657,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1689,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1698,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1704,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1727,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1749,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1782,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1812,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1815,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1825,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode1_convoyeur.dart",
+      "line": 1858,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 469,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 596,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 604,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 631,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 977,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 992,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1041,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1050,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1052,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1070,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1117,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1165,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1252,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1273,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1303,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1336,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1358,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1474,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1477,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1582,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1604,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1722,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1756,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1771,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1783,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1797,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1815,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1908,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 1966,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2007,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2095,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2144,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2160,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2188,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2242,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2254,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/mode2_convoye.dart",
+      "line": 2285,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 583,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 807,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 814,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 817,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 835,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 915,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 953,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 973,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 1112,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 1133,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 1144,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 1153,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 1182,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 1217,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/notifications_screen.dart",
+      "line": 1247,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 46,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 115,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 137,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 181,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 203,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 212,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 258,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/options_screen.dart",
+      "line": 313,
+      "rule": "unused_element",
+      "message": "The declaration '_showUniversityDialog' isn't referenced.\nTry removing the declaration of '_showUniversityDialog'.",
+      "severity": "warning",
+      "impact": "warning"
+    },
+    {
+      "file": "lib/screens/home/publier_trajet_screen.dart",
+      "line": 362,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/publier_trajet_screen.dart",
+      "line": 365,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/publier_trajet_screen.dart",
+      "line": 463,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/publier_trajet_screen.dart",
+      "line": 478,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/publier_trajet_screen.dart",
+      "line": 549,
+      "rule": "deprecated_member_use",
+      "message": "'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/home/publier_trajet_screen.dart",
+      "line": 734,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
+      "line": 217,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
+      "line": 263,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
+      "line": 365,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
+      "line": 375,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
+      "line": 460,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    },
+    {
+      "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
+      "line": 478,
+      "rule": "deprecated_member_use",
+      "message": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "severity": "info",
+      "impact": "info"
+    }
+  ],
+  "summary": {
+    "totalViolations": 256,
+    "filesWithIssues": 19,
+    "bySeverity": {
+      "info": 255,
+      "warning": 1
+    },
+    "byImpact": {
+      "info": 255,
+      "warning": 1
+    },
+    "issuesByRule": {
+      "deprecated_member_use": 251,
+      "control_flow_in_finally": 1,
+      "unnecessary_nullable_for_final_variable_declarations": 2,
+      "unnecessary_underscores": 1,
+      "unused_element": 1
+    },
+    "byRuleType": {
+      "unspecified": 256
+    },
+    "byRuleStatus": {
+      "ready": 256
+    }
+  },
+  "config": {
+    "tier": "recommended",
+    "ruleMetadataByRule": {}
+  }
+}

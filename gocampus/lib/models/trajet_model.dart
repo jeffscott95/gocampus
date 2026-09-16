@@ -1,71 +1,30 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 class TrajetModel {
-  // ============================================================
-  // IDENTIFICATION
-  // ============================================================
-
+  
   final String id;
-
-  // ============================================================
-  // CONVOYEUR
-  // ============================================================
-
   final String uidConducteur;
   final String nomConducteur;
   final String photoConducteur;
   final String telephoneConducteur;
-
-  // ============================================================
-  // TRAJET
-  // ============================================================
-
   final String depart;
   final String destination;
-
   final double latitudeDepart;
   final double longitudeDepart;
-
   final double latitudeDestination;
   final double longitudeDestination;
-
-  // ============================================================
-  // DATE / HEURE
-  // ============================================================
-
   final DateTime dateDepart;
   final String heureDepart;
-
-  // ============================================================
-  // PLACES / PRIX
-  // ============================================================
-
   final int placesTotales;
   final int placesDisponibles;
-
   final double prix;
-
-  // ============================================================
-  // VÉHICULE
-  // ============================================================
-
   final String modeDeplacement;
   final String descriptionVehicule;
   final String couleurVehicule;
   final String immatriculation;
-
-  // ============================================================
-  // DESCRIPTION / STATUT
-  // ============================================================
-
   final String description;
   final String statut;
-
   final DateTime dateCreation;
-
-  // ============================================================
-  // CONSTRUCTEUR
-  // ============================================================
 
   TrajetModel({
     required this.id,

@@ -2310,6 +2310,1122 @@
           "grade": "A"
         }
       }
+    },
+    {
+      "timestamp": "2026-09-04T10:09:04.497Z",
+      "extensionVersion": "15.2.8",
+      "packages": {
+        "cached_network_image": {
+          "version": "3.4.1",
+          "score": 53.8,
+          "category": "stable",
+          "grade": "B"
+        },
+        "cloud_firestore": {
+          "version": "6.8.0",
+          "score": 79.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "connectivity_plus": {
+          "version": "7.3.1",
+          "score": 70.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "cupertino_icons": {
+          "version": "1.0.9",
+          "score": 51.4,
+          "category": "stable",
+          "grade": "B"
+        },
+        "firebase_auth": {
+          "version": "6.5.7",
+          "score": 80.5,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_core": {
+          "version": "4.13.0",
+          "score": 81.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_messaging": {
+          "version": "16.5.0",
+          "score": 80.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_storage": {
+          "version": "13.4.6",
+          "score": 78.2,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_launcher_icons": {
+          "version": "0.14.4",
+          "score": 6.2,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_lints": {
+          "version": "6.0.0",
+          "score": 10,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_local_notifications": {
+          "version": "22.2.0",
+          "score": 63.3,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_map": {
+          "version": "8.3.1",
+          "score": 80.7,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_spinkit": {
+          "version": "5.2.2",
+          "score": 13.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "geocoding": {
+          "version": "5.0.0",
+          "score": 71.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "geolocator": {
+          "version": "14.0.3",
+          "score": 65.1,
+          "category": "stable",
+          "grade": "B"
+        },
+        "google_maps_flutter": {
+          "version": "2.18.0",
+          "score": 74,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "image_picker": {
+          "version": "1.2.3",
+          "score": 69.5,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "intl": {
+          "version": "0.20.3",
+          "score": 73.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "latlong2": {
+          "version": "0.10.1",
+          "score": 54.1,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path": {
+          "version": "1.9.1",
+          "score": 10,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "path_provider": {
+          "version": "2.1.6",
+          "score": 68.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "provider": {
+          "version": "6.1.5+1",
+          "score": 0,
+          "category": "abandoned",
+          "grade": "E"
+        },
+        "shared_preferences": {
+          "version": "2.5.5",
+          "score": 50.4,
+          "category": "stable",
+          "grade": "B"
+        },
+        "sqflite": {
+          "version": "2.4.2+1",
+          "score": 69.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "url_launcher": {
+          "version": "6.3.2",
+          "score": 13,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "uuid": {
+          "version": "4.6.0",
+          "score": 77.9,
+          "category": "vibrant",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-09-06T16:05:45.894Z",
+      "extensionVersion": "15.2.12",
+      "packages": {
+        "cached_network_image": {
+          "version": "3.4.1",
+          "score": 53.1,
+          "category": "stable",
+          "grade": "B"
+        },
+        "cloud_firestore": {
+          "version": "6.8.0",
+          "score": 78.6,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "connectivity_plus": {
+          "version": "7.3.1",
+          "score": 70.2,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "cupertino_icons": {
+          "version": "1.0.9",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "firebase_auth": {
+          "version": "6.5.7",
+          "score": 78.4,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_core": {
+          "version": "4.13.0",
+          "score": 79.2,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_messaging": {
+          "version": "16.5.0",
+          "score": 78.2,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_storage": {
+          "version": "13.4.6",
+          "score": 76.4,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_launcher_icons": {
+          "version": "0.14.4",
+          "score": 6.2,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_lints": {
+          "version": "6.0.0",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_local_notifications": {
+          "version": "22.2.0",
+          "score": 78.5,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_map": {
+          "version": "8.3.1",
+          "score": 83.3,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_spinkit": {
+          "version": "5.2.2",
+          "score": 13.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "geocoding": {
+          "version": "5.0.0",
+          "score": 70.5,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "geolocator": {
+          "version": "14.0.3",
+          "score": 64.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "google_maps_flutter": {
+          "version": "2.18.0",
+          "score": 62.099999999999994,
+          "category": "stable",
+          "grade": "B"
+        },
+        "image_picker": {
+          "version": "1.2.3",
+          "score": 62,
+          "category": "stable",
+          "grade": "B"
+        },
+        "intl": {
+          "version": "0.20.3",
+          "score": 73.5,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "latlong2": {
+          "version": "0.10.1",
+          "score": 58.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path": {
+          "version": "1.9.1",
+          "score": 10,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "path_provider": {
+          "version": "2.1.6",
+          "score": 64,
+          "category": "stable",
+          "grade": "B"
+        },
+        "provider": {
+          "version": "6.1.5+1",
+          "score": 14.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "shared_preferences": {
+          "version": "2.5.5",
+          "score": 61.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "sqflite": {
+          "version": "2.4.2+1",
+          "score": 2.5,
+          "category": "abandoned",
+          "grade": "E"
+        },
+        "url_launcher": {
+          "version": "6.3.2",
+          "score": 63,
+          "category": "stable",
+          "grade": "B"
+        },
+        "uuid": {
+          "version": "4.6.0",
+          "score": 77.3,
+          "category": "vibrant",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-09-08T14:39:44.095Z",
+      "extensionVersion": "16.0.1",
+      "packages": {
+        "cached_network_image": {
+          "version": "3.4.1",
+          "score": 52.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "cloud_firestore": {
+          "version": "6.8.0",
+          "score": 78.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "connectivity_plus": {
+          "version": "7.3.1",
+          "score": 69.6,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "cupertino_icons": {
+          "version": "1.0.9",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "firebase_auth": {
+          "version": "6.5.7",
+          "score": 79,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_core": {
+          "version": "4.13.0",
+          "score": 80,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_messaging": {
+          "version": "16.5.0",
+          "score": 79,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_storage": {
+          "version": "13.4.6",
+          "score": 77.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_launcher_icons": {
+          "version": "0.14.4",
+          "score": 6.2,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_lints": {
+          "version": "6.0.0",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_local_notifications": {
+          "version": "22.2.0",
+          "score": 65.3,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_map": {
+          "version": "8.3.1",
+          "score": 93.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_spinkit": {
+          "version": "5.2.2",
+          "score": 13.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "geocoding": {
+          "version": "5.0.0",
+          "score": 70.3,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "geolocator": {
+          "version": "14.0.3",
+          "score": 64.1,
+          "category": "stable",
+          "grade": "B"
+        },
+        "google_maps_flutter": {
+          "version": "2.18.0",
+          "score": 73.2,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "image_picker": {
+          "version": "1.2.3",
+          "score": 68.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "intl": {
+          "version": "0.20.3",
+          "score": 73.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "latlong2": {
+          "version": "0.10.1",
+          "score": 58.4,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path": {
+          "version": "1.9.1",
+          "score": 15,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "path_provider": {
+          "version": "2.1.6",
+          "score": 67.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "provider": {
+          "version": "6.1.5+1",
+          "score": 14.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "shared_preferences": {
+          "version": "2.5.5",
+          "score": 49.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "sqflite": {
+          "version": "2.4.2+1",
+          "score": 68.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "url_launcher": {
+          "version": "6.3.2",
+          "score": 13,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "uuid": {
+          "version": "4.6.0",
+          "score": 77,
+          "category": "vibrant",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-09-09T10:44:57.904Z",
+      "extensionVersion": "16.0.1",
+      "packages": {
+        "cached_network_image": {
+          "version": "3.4.1",
+          "score": 52.3,
+          "category": "stable",
+          "grade": "B"
+        },
+        "cloud_firestore": {
+          "version": "6.8.0",
+          "score": 78.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "connectivity_plus": {
+          "version": "7.3.1",
+          "score": 69.2,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "cupertino_icons": {
+          "version": "1.0.9",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "firebase_auth": {
+          "version": "6.5.7",
+          "score": 79,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_core": {
+          "version": "4.13.0",
+          "score": 80,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_messaging": {
+          "version": "16.5.0",
+          "score": 79,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_storage": {
+          "version": "13.4.6",
+          "score": 77.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_launcher_icons": {
+          "version": "0.14.4",
+          "score": 6.2,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_lints": {
+          "version": "6.0.0",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_local_notifications": {
+          "version": "22.2.0",
+          "score": 65.2,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_map": {
+          "version": "8.3.1",
+          "score": 93.1,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_spinkit": {
+          "version": "5.2.2",
+          "score": 11.7,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "geocoding": {
+          "version": "5.0.0",
+          "score": 61,
+          "category": "stable",
+          "grade": "B"
+        },
+        "geolocator": {
+          "version": "14.0.3",
+          "score": 57.9,
+          "category": "stable",
+          "grade": "B"
+        },
+        "google_maps_flutter": {
+          "version": "2.18.0",
+          "score": 62.099999999999994,
+          "category": "stable",
+          "grade": "B"
+        },
+        "image_picker": {
+          "version": "1.2.3",
+          "score": 68.6,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "intl": {
+          "version": "0.20.3",
+          "score": 72.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "latlong2": {
+          "version": "0.10.1",
+          "score": 58.2,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path": {
+          "version": "1.9.1",
+          "score": 15,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "path_provider": {
+          "version": "2.1.6",
+          "score": 67.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "provider": {
+          "version": "6.1.5+1",
+          "score": 14.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "shared_preferences": {
+          "version": "2.5.5",
+          "score": 49.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "sqflite": {
+          "version": "2.4.2+1",
+          "score": 68.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "url_launcher": {
+          "version": "6.3.2",
+          "score": 13,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "uuid": {
+          "version": "4.6.0",
+          "score": 77,
+          "category": "vibrant",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-09-11T09:19:43.170Z",
+      "extensionVersion": "16.4.1",
+      "packages": {
+        "cached_network_image": {
+          "version": "3.4.1",
+          "score": 51.8,
+          "category": "stable",
+          "grade": "B"
+        },
+        "cloud_firestore": {
+          "version": "6.8.0",
+          "score": 79.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "connectivity_plus": {
+          "version": "7.3.1",
+          "score": 68.6,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "cupertino_icons": {
+          "version": "1.0.9",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "firebase_auth": {
+          "version": "6.5.7",
+          "score": 80.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_core": {
+          "version": "4.13.0",
+          "score": 81.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_messaging": {
+          "version": "16.5.0",
+          "score": 80.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_storage": {
+          "version": "13.4.6",
+          "score": 78.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_launcher_icons": {
+          "version": "0.14.4",
+          "score": 6.2,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_lints": {
+          "version": "6.0.0",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_local_notifications": {
+          "version": "22.2.0",
+          "score": 64.6,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_map": {
+          "version": "8.3.1",
+          "score": 92.4,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_spinkit": {
+          "version": "5.2.2",
+          "score": 11.3,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "geocoding": {
+          "version": "5.0.0",
+          "score": 69.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "geolocator": {
+          "version": "14.0.3",
+          "score": 63.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "google_maps_flutter": {
+          "version": "2.18.0",
+          "score": 62.099999999999994,
+          "category": "stable",
+          "grade": "B"
+        },
+        "image_picker": {
+          "version": "1.2.3",
+          "score": 62,
+          "category": "stable",
+          "grade": "B"
+        },
+        "intl": {
+          "version": "0.20.3",
+          "score": 72.7,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "latlong2": {
+          "version": "0.10.1",
+          "score": 57.8,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path": {
+          "version": "1.9.1",
+          "score": 15,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "path_provider": {
+          "version": "2.1.6",
+          "score": 64,
+          "category": "stable",
+          "grade": "B"
+        },
+        "provider": {
+          "version": "6.1.5+1",
+          "score": 14.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "shared_preferences": {
+          "version": "2.5.5",
+          "score": 61.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "sqflite": {
+          "version": "2.4.2+1",
+          "score": 87.5,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "url_launcher": {
+          "version": "6.3.2",
+          "score": 63,
+          "category": "stable",
+          "grade": "B"
+        },
+        "uuid": {
+          "version": "4.6.0",
+          "score": 76.6,
+          "category": "vibrant",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-09-11T11:50:05.203Z",
+      "extensionVersion": "16.4.1",
+      "packages": {
+        "cached_network_image": {
+          "version": "3.4.1",
+          "score": 51.8,
+          "category": "stable",
+          "grade": "B"
+        },
+        "cloud_firestore": {
+          "version": "6.8.0",
+          "score": 79.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "connectivity_plus": {
+          "version": "7.3.1",
+          "score": 68.6,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "cupertino_icons": {
+          "version": "1.0.9",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "firebase_auth": {
+          "version": "6.5.7",
+          "score": 80.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_core": {
+          "version": "4.13.0",
+          "score": 81.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_messaging": {
+          "version": "16.5.0",
+          "score": 80.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_storage": {
+          "version": "13.4.6",
+          "score": 78.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_launcher_icons": {
+          "version": "0.14.4",
+          "score": 6.2,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_lints": {
+          "version": "6.0.0",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_local_notifications": {
+          "version": "22.2.0",
+          "score": 64.6,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_map": {
+          "version": "8.3.1",
+          "score": 92.4,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_spinkit": {
+          "version": "5.2.2",
+          "score": 11.3,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "image_picker": {
+          "version": "1.2.3",
+          "score": 62,
+          "category": "stable",
+          "grade": "B"
+        },
+        "intl": {
+          "version": "0.20.3",
+          "score": 73.2,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "latlong2": {
+          "version": "0.10.1",
+          "score": 57.8,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path": {
+          "version": "1.9.1",
+          "score": 68,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path_provider": {
+          "version": "2.1.6",
+          "score": 64,
+          "category": "stable",
+          "grade": "B"
+        },
+        "provider": {
+          "version": "6.1.5+1",
+          "score": 14.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "shared_preferences": {
+          "version": "2.5.5",
+          "score": 61.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "sqflite": {
+          "version": "2.4.2+1",
+          "score": 41,
+          "category": "stable",
+          "grade": "B"
+        },
+        "url_launcher": {
+          "version": "6.3.2",
+          "score": 63,
+          "category": "stable",
+          "grade": "B"
+        },
+        "uuid": {
+          "version": "4.6.0",
+          "score": 36.3,
+          "category": "outdated",
+          "grade": "C"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-09-11T11:57:21.486Z",
+      "extensionVersion": "16.4.1",
+      "packages": {
+        "cached_network_image": {
+          "version": "3.4.1",
+          "score": 51.8,
+          "category": "stable",
+          "grade": "B"
+        },
+        "cloud_firestore": {
+          "version": "6.8.0",
+          "score": 79.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "connectivity_plus": {
+          "version": "7.3.1",
+          "score": 68.6,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "cupertino_icons": {
+          "version": "1.0.9",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "firebase_auth": {
+          "version": "6.5.7",
+          "score": 80.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_core": {
+          "version": "4.13.0",
+          "score": 81.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_messaging": {
+          "version": "16.5.0",
+          "score": 80.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "firebase_storage": {
+          "version": "13.4.6",
+          "score": 78.9,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_launcher_icons": {
+          "version": "0.14.4",
+          "score": 6.2,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "flutter_lints": {
+          "version": "6.0.0",
+          "score": 62.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_local_notifications": {
+          "version": "22.2.0",
+          "score": 64.6,
+          "category": "stable",
+          "grade": "B"
+        },
+        "flutter_map": {
+          "version": "8.3.1",
+          "score": 92.4,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "flutter_spinkit": {
+          "version": "5.2.2",
+          "score": 11.3,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "geocoding": {
+          "version": "5.0.0",
+          "score": 71.8,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "geolocator": {
+          "version": "14.0.3",
+          "score": 63.7,
+          "category": "stable",
+          "grade": "B"
+        },
+        "google_maps_flutter": {
+          "version": "2.18.0",
+          "score": 62.099999999999994,
+          "category": "stable",
+          "grade": "B"
+        },
+        "image_picker": {
+          "version": "1.2.3",
+          "score": 62,
+          "category": "stable",
+          "grade": "B"
+        },
+        "intl": {
+          "version": "0.20.3",
+          "score": 72.5,
+          "category": "vibrant",
+          "grade": "A"
+        },
+        "latlong2": {
+          "version": "0.10.1",
+          "score": 57.8,
+          "category": "stable",
+          "grade": "B"
+        },
+        "path": {
+          "version": "1.9.1",
+          "score": 15,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "path_provider": {
+          "version": "2.1.6",
+          "score": 64,
+          "category": "stable",
+          "grade": "B"
+        },
+        "provider": {
+          "version": "6.1.5+1",
+          "score": 14.1,
+          "category": "outdated",
+          "grade": "C"
+        },
+        "shared_preferences": {
+          "version": "2.5.5",
+          "score": 61.5,
+          "category": "stable",
+          "grade": "B"
+        },
+        "sqflite": {
+          "version": "2.4.2+1",
+          "score": 41,
+          "category": "stable",
+          "grade": "B"
+        },
+        "url_launcher": {
+          "version": "6.3.2",
+          "score": 63,
+          "category": "stable",
+          "grade": "B"
+        },
+        "uuid": {
+          "version": "4.6.0",
+          "score": 36.3,
+          "category": "outdated",
+          "grade": "C"
+        }
+      }
     }
   ]
 }

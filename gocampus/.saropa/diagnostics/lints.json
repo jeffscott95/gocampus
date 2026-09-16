@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "producer": {
     "name": "saropa_lints",
-    "version": "15.2.2"
+    "version": "16.4.1"
   },
-  "generatedAt": "2026-09-01T10:25:46.329Z",
+  "generatedAt": "2026-09-16T15:04:46.239Z",
   "diagnostics": [
     {
       "id": "lints:deprecated_member_use:lib/screens/auth/auth_screen.dart:391",
@@ -1709,7 +1709,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:88",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:187",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1717,7 +1717,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 88
+        "line": 187
       },
       "fix": {
         "kind": "command",
@@ -1732,7 +1732,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:136",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:253",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1740,7 +1740,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 136
+        "line": 253
       },
       "fix": {
         "kind": "command",
@@ -1755,7 +1755,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:139",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:256",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1763,7 +1763,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 139
+        "line": 256
       },
       "fix": {
         "kind": "command",
@@ -1778,7 +1778,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:148",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:274",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1786,7 +1786,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 148
+        "line": 274
       },
       "fix": {
         "kind": "command",
@@ -1801,53 +1801,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:unnecessary_null_comparison:lib/screens/home/layout/main_layout.dart:149",
-      "source": "lints",
-      "severity": "warning",
-      "category": "other",
-      "title": "The operand can't be 'null', so the condition is always 'true'.\nRemove the condition.",
-      "ruleId": "unnecessary_null_comparison",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 149
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "unnecessary_null_comparison"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:unnecessary_null_comparison:lib/screens/home/layout/main_layout.dart:152",
-      "source": "lints",
-      "severity": "warning",
-      "category": "other",
-      "title": "The operand can't be 'null', so the condition is always 'false'.\nTry removing the condition, an enclosing condition, or the whole conditional statement.",
-      "ruleId": "unnecessary_null_comparison",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 152
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "unnecessary_null_comparison"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:173",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:301",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1855,7 +1809,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 173
+        "line": 301
       },
       "fix": {
         "kind": "command",
@@ -1870,7 +1824,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:273",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:403",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1878,7 +1832,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 273
+        "line": 403
       },
       "fix": {
         "kind": "command",
@@ -1893,7 +1847,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:292",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:422",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1901,7 +1855,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 292
+        "line": 422
       },
       "fix": {
         "kind": "command",
@@ -1916,7 +1870,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:300",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:430",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1924,7 +1878,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 300
+        "line": 430
       },
       "fix": {
         "kind": "command",
@@ -1939,7 +1893,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:318",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:448",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1947,7 +1901,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 318
+        "line": 448
       },
       "fix": {
         "kind": "command",
@@ -1962,7 +1916,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:323",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:453",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1970,7 +1924,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 323
+        "line": 453
       },
       "fix": {
         "kind": "command",
@@ -1985,7 +1939,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:398",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:529",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -1993,145 +1947,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 398
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "deprecated_member_use"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:441",
-      "source": "lints",
-      "severity": "info",
-      "category": "other",
-      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
-      "ruleId": "deprecated_member_use",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 441
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "deprecated_member_use"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:445",
-      "source": "lints",
-      "severity": "info",
-      "category": "other",
-      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
-      "ruleId": "deprecated_member_use",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 445
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "deprecated_member_use"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:496",
-      "source": "lints",
-      "severity": "info",
-      "category": "other",
-      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
-      "ruleId": "deprecated_member_use",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 496
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "deprecated_member_use"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:499",
-      "source": "lints",
-      "severity": "info",
-      "category": "other",
-      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
-      "ruleId": "deprecated_member_use",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 499
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "deprecated_member_use"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:507",
-      "source": "lints",
-      "severity": "info",
-      "category": "other",
-      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
-      "ruleId": "deprecated_member_use",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 507
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "deprecated_member_use"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:515",
-      "source": "lints",
-      "severity": "info",
-      "category": "other",
-      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
-      "ruleId": "deprecated_member_use",
-      "location": {
-        "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 515
+        "line": 529
       },
       "fix": {
         "kind": "command",
@@ -2169,7 +1985,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:581",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:576",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2177,7 +1993,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 581
+        "line": 576
       },
       "fix": {
         "kind": "command",
@@ -2192,7 +2008,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:592",
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:627",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2200,7 +2016,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/layout/main_layout.dart",
-        "line": 592
+        "line": 627
       },
       "fix": {
         "kind": "command",
@@ -2209,6 +2025,236 @@
         "args": [
           {
             "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:630",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 630
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:638",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 638
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:646",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 646
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:701",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 701
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:710",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 710
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:721",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 721
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:755",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 755
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:764",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 764
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/layout/main_layout.dart:776",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 776
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:unnecessary_nullable_for_final_variable_declarations:lib/screens/home/layout/main_layout.dart:246",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "Type could be non-nullable.\nTry changing the type to be non-nullable.",
+      "ruleId": "unnecessary_nullable_for_final_variable_declarations",
+      "location": {
+        "file": "lib/screens/home/layout/main_layout.dart",
+        "line": 246
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "unnecessary_nullable_for_final_variable_declarations"
           }
         ]
       },
@@ -2675,7 +2721,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/menu/edit_profile_screen.dart:302",
+      "id": "lints:deprecated_member_use:lib/screens/home/menu/edit_profile_screen.dart:323",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2683,7 +2729,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/menu/edit_profile_screen.dart",
-        "line": 302
+        "line": 323
       },
       "fix": {
         "kind": "command",
@@ -2698,7 +2744,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/menu/edit_profile_screen.dart:459",
+      "id": "lints:deprecated_member_use:lib/screens/home/menu/edit_profile_screen.dart:480",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2706,7 +2752,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/menu/edit_profile_screen.dart",
-        "line": 459
+        "line": 480
       },
       "fix": {
         "kind": "command",
@@ -2721,7 +2767,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/menu/edit_profile_screen.dart:472",
+      "id": "lints:deprecated_member_use:lib/screens/home/menu/edit_profile_screen.dart:493",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2729,7 +2775,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/menu/edit_profile_screen.dart",
-        "line": 472
+        "line": 493
       },
       "fix": {
         "kind": "command",
@@ -2744,7 +2790,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:unnecessary_underscores:lib/screens/home/menu/edit_profile_screen.dart:501",
+      "id": "lints:unnecessary_underscores:lib/screens/home/menu/edit_profile_screen.dart:530",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2752,7 +2798,7 @@
       "ruleId": "unnecessary_underscores",
       "location": {
         "file": "lib/screens/home/menu/edit_profile_screen.dart",
-        "line": 501
+        "line": 530
       },
       "fix": {
         "kind": "command",
@@ -2813,7 +2859,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/menu/profile_screen.dart:197",
+      "id": "lints:deprecated_member_use:lib/screens/home/menu/profile_screen.dart:208",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2821,7 +2867,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/menu/profile_screen.dart",
-        "line": 197
+        "line": 208
       },
       "fix": {
         "kind": "command",
@@ -2836,7 +2882,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/menu/profile_screen.dart:259",
+      "id": "lints:deprecated_member_use:lib/screens/home/menu/profile_screen.dart:270",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2844,7 +2890,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/menu/profile_screen.dart",
-        "line": 259
+        "line": 270
       },
       "fix": {
         "kind": "command",
@@ -2859,7 +2905,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/menu/profile_screen.dart:368",
+      "id": "lints:deprecated_member_use:lib/screens/home/menu/profile_screen.dart:379",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2867,7 +2913,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/menu/profile_screen.dart",
-        "line": 368
+        "line": 379
       },
       "fix": {
         "kind": "command",
@@ -2882,7 +2928,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:unnecessary_nullable_for_final_variable_declarations:lib/screens/home/menu/profile_screen.dart:173",
+      "id": "lints:unnecessary_nullable_for_final_variable_declarations:lib/screens/home/menu/profile_screen.dart:181",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2890,7 +2936,7 @@
       "ruleId": "unnecessary_nullable_for_final_variable_declarations",
       "location": {
         "file": "lib/screens/home/menu/profile_screen.dart",
-        "line": 173
+        "line": 181
       },
       "fix": {
         "kind": "command",
@@ -2905,7 +2951,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:450",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:451",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2913,7 +2959,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 450
+        "line": 451
       },
       "fix": {
         "kind": "command",
@@ -2928,7 +2974,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:458",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:459",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2936,7 +2982,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 458
+        "line": 459
       },
       "fix": {
         "kind": "command",
@@ -2951,7 +2997,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:495",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:496",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2959,7 +3005,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 495
+        "line": 496
       },
       "fix": {
         "kind": "command",
@@ -2974,7 +3020,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:508",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:509",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -2982,7 +3028,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 508
+        "line": 509
       },
       "fix": {
         "kind": "command",
@@ -2997,7 +3043,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:536",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:537",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3005,7 +3051,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 536
+        "line": 537
       },
       "fix": {
         "kind": "command",
@@ -3020,7 +3066,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:539",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:540",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3028,7 +3074,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 539
+        "line": 540
       },
       "fix": {
         "kind": "command",
@@ -3043,7 +3089,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:549",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:550",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3051,7 +3097,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 549
+        "line": 550
       },
       "fix": {
         "kind": "command",
@@ -3066,7 +3112,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:586",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:587",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3074,7 +3120,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 586
+        "line": 587
       },
       "fix": {
         "kind": "command",
@@ -3089,7 +3135,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:597",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:598",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3097,7 +3143,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 597
+        "line": 598
       },
       "fix": {
         "kind": "command",
@@ -3112,7 +3158,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:639",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:640",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3120,7 +3166,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 639
+        "line": 640
       },
       "fix": {
         "kind": "command",
@@ -3135,7 +3181,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:641",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:642",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3143,7 +3189,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 641
+        "line": 642
       },
       "fix": {
         "kind": "command",
@@ -3158,7 +3204,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:668",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:669",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3166,7 +3212,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 668
+        "line": 669
       },
       "fix": {
         "kind": "command",
@@ -3181,7 +3227,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:672",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:673",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3189,7 +3235,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 672
+        "line": 673
       },
       "fix": {
         "kind": "command",
@@ -3204,7 +3250,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:693",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:694",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3212,7 +3258,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 693
+        "line": 694
       },
       "fix": {
         "kind": "command",
@@ -3227,7 +3273,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:723",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:724",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3235,7 +3281,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 723
+        "line": 724
       },
       "fix": {
         "kind": "command",
@@ -3250,7 +3296,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:760",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:761",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3258,7 +3304,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 760
+        "line": 761
       },
       "fix": {
         "kind": "command",
@@ -3273,7 +3319,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:776",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:777",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3281,7 +3327,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 776
+        "line": 777
       },
       "fix": {
         "kind": "command",
@@ -3296,7 +3342,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:797",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:798",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3304,7 +3350,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 797
+        "line": 798
       },
       "fix": {
         "kind": "command",
@@ -3319,7 +3365,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:932",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:933",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3327,7 +3373,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 932
+        "line": 933
       },
       "fix": {
         "kind": "command",
@@ -3342,7 +3388,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:941",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:942",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3350,7 +3396,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 941
+        "line": 942
       },
       "fix": {
         "kind": "command",
@@ -3365,7 +3411,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1039",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1040",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3373,7 +3419,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1039
+        "line": 1040
       },
       "fix": {
         "kind": "command",
@@ -3388,7 +3434,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1042",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1043",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3396,7 +3442,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1042
+        "line": 1043
       },
       "fix": {
         "kind": "command",
@@ -3411,7 +3457,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1052",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1060",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3419,7 +3465,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1052
+        "line": 1060
       },
       "fix": {
         "kind": "command",
@@ -3434,7 +3480,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1093",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1098",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3442,7 +3488,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1093
+        "line": 1098
       },
       "fix": {
         "kind": "command",
@@ -3457,7 +3503,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1108",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1113",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3465,7 +3511,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1108
+        "line": 1113
       },
       "fix": {
         "kind": "command",
@@ -3480,7 +3526,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1122",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1127",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3488,7 +3534,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1122
+        "line": 1127
       },
       "fix": {
         "kind": "command",
@@ -3503,7 +3549,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1168",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1173",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3511,7 +3557,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1168
+        "line": 1173
       },
       "fix": {
         "kind": "command",
@@ -3526,7 +3572,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1176",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1181",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3534,7 +3580,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1176
+        "line": 1181
       },
       "fix": {
         "kind": "command",
@@ -3549,7 +3595,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1184",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1189",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3557,7 +3603,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1184
+        "line": 1189
       },
       "fix": {
         "kind": "command",
@@ -3572,7 +3618,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1192",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1197",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3580,7 +3626,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1192
+        "line": 1197
       },
       "fix": {
         "kind": "command",
@@ -3595,7 +3641,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1227",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1232",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3603,7 +3649,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1227
+        "line": 1232
       },
       "fix": {
         "kind": "command",
@@ -3618,7 +3664,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1296",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1301",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3626,7 +3672,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1296
+        "line": 1301
       },
       "fix": {
         "kind": "command",
@@ -3641,7 +3687,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1304",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1316",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3649,7 +3695,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1304
+        "line": 1316
       },
       "fix": {
         "kind": "command",
@@ -3664,7 +3710,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1345",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1354",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3672,7 +3718,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1345
+        "line": 1354
       },
       "fix": {
         "kind": "command",
@@ -3687,7 +3733,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1371",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1380",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3695,7 +3741,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1371
+        "line": 1380
       },
       "fix": {
         "kind": "command",
@@ -3710,7 +3756,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1383",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1392",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3718,7 +3764,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1383
+        "line": 1392
       },
       "fix": {
         "kind": "command",
@@ -3733,7 +3779,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1424",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1433",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3741,7 +3787,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1424
+        "line": 1433
       },
       "fix": {
         "kind": "command",
@@ -3756,7 +3802,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1454",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1463",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3764,7 +3810,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1454
+        "line": 1463
       },
       "fix": {
         "kind": "command",
@@ -3779,7 +3825,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1517",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1526",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3787,7 +3833,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1517
+        "line": 1526
       },
       "fix": {
         "kind": "command",
@@ -3802,7 +3848,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1540",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1549",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3810,30 +3856,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1540
-      },
-      "fix": {
-        "kind": "command",
-        "title": "Explain this rule",
-        "command": "saropaLints.explainRule",
-        "args": [
-          {
-            "ruleId": "deprecated_member_use"
-          }
-        ]
-      },
-      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
-    },
-    {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1576",
-      "source": "lints",
-      "severity": "info",
-      "category": "other",
-      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
-      "ruleId": "deprecated_member_use",
-      "location": {
-        "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1576
+        "line": 1549
       },
       "fix": {
         "kind": "command",
@@ -3871,7 +3894,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1605",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1594",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3879,7 +3902,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1605
+        "line": 1594
       },
       "fix": {
         "kind": "command",
@@ -3894,7 +3917,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1612",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1614",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3902,7 +3925,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1612
+        "line": 1614
       },
       "fix": {
         "kind": "command",
@@ -3940,7 +3963,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1641",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1630",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3948,7 +3971,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1641
+        "line": 1630
       },
       "fix": {
         "kind": "command",
@@ -3963,7 +3986,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1648",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1650",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3971,7 +3994,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1648
+        "line": 1650
       },
       "fix": {
         "kind": "command",
@@ -3986,7 +4009,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1680",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1657",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -3994,7 +4017,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1680
+        "line": 1657
       },
       "fix": {
         "kind": "command",
@@ -4032,7 +4055,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1695",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1698",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4040,7 +4063,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1695
+        "line": 1698
       },
       "fix": {
         "kind": "command",
@@ -4055,7 +4078,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1718",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1704",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4063,7 +4086,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1718
+        "line": 1704
       },
       "fix": {
         "kind": "command",
@@ -4078,7 +4101,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1740",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1727",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4086,7 +4109,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1740
+        "line": 1727
       },
       "fix": {
         "kind": "command",
@@ -4101,7 +4124,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1773",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1749",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4109,7 +4132,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1773
+        "line": 1749
       },
       "fix": {
         "kind": "command",
@@ -4124,7 +4147,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1803",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1782",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4132,7 +4155,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1803
+        "line": 1782
       },
       "fix": {
         "kind": "command",
@@ -4147,7 +4170,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1806",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1812",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4155,7 +4178,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1806
+        "line": 1812
       },
       "fix": {
         "kind": "command",
@@ -4170,7 +4193,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1816",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1815",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4178,7 +4201,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1816
+        "line": 1815
       },
       "fix": {
         "kind": "command",
@@ -4193,7 +4216,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1849",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1825",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4201,7 +4224,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode1_convoyeur.dart",
-        "line": 1849
+        "line": 1825
       },
       "fix": {
         "kind": "command",
@@ -4216,15 +4239,15 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:468",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode1_convoyeur.dart:1858",
       "source": "lints",
       "severity": "info",
       "category": "other",
       "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
       "ruleId": "deprecated_member_use",
       "location": {
-        "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 468
+        "file": "lib/screens/home/mode1_convoyeur.dart",
+        "line": 1858
       },
       "fix": {
         "kind": "command",
@@ -4239,7 +4262,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:595",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:469",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4247,7 +4270,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 595
+        "line": 469
       },
       "fix": {
         "kind": "command",
@@ -4262,7 +4285,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:603",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:596",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4270,7 +4293,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 603
+        "line": 596
       },
       "fix": {
         "kind": "command",
@@ -4285,7 +4308,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:630",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:604",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4293,7 +4316,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 630
+        "line": 604
       },
       "fix": {
         "kind": "command",
@@ -4308,7 +4331,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:974",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:631",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4316,7 +4339,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 974
+        "line": 631
       },
       "fix": {
         "kind": "command",
@@ -4331,7 +4354,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:989",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:977",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4339,7 +4362,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 989
+        "line": 977
       },
       "fix": {
         "kind": "command",
@@ -4354,7 +4377,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1038",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:992",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4362,7 +4385,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1038
+        "line": 992
       },
       "fix": {
         "kind": "command",
@@ -4377,7 +4400,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1047",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1041",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4385,7 +4408,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1047
+        "line": 1041
       },
       "fix": {
         "kind": "command",
@@ -4400,7 +4423,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1049",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1050",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4408,7 +4431,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1049
+        "line": 1050
       },
       "fix": {
         "kind": "command",
@@ -4423,7 +4446,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1067",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1052",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4431,7 +4454,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1067
+        "line": 1052
       },
       "fix": {
         "kind": "command",
@@ -4446,7 +4469,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1114",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1070",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4454,7 +4477,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1114
+        "line": 1070
       },
       "fix": {
         "kind": "command",
@@ -4469,7 +4492,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1162",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1117",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4477,7 +4500,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1162
+        "line": 1117
       },
       "fix": {
         "kind": "command",
@@ -4492,7 +4515,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1251",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1165",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4500,7 +4523,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1251
+        "line": 1165
       },
       "fix": {
         "kind": "command",
@@ -4515,7 +4538,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1272",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1252",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4523,7 +4546,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1272
+        "line": 1252
       },
       "fix": {
         "kind": "command",
@@ -4538,7 +4561,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1302",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1273",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4546,7 +4569,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1302
+        "line": 1273
       },
       "fix": {
         "kind": "command",
@@ -4561,7 +4584,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1335",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1303",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4569,7 +4592,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1335
+        "line": 1303
       },
       "fix": {
         "kind": "command",
@@ -4584,7 +4607,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1357",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1336",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4592,7 +4615,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1357
+        "line": 1336
       },
       "fix": {
         "kind": "command",
@@ -4607,7 +4630,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1473",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1358",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4615,7 +4638,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1473
+        "line": 1358
       },
       "fix": {
         "kind": "command",
@@ -4630,7 +4653,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1476",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1474",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4638,7 +4661,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1476
+        "line": 1474
       },
       "fix": {
         "kind": "command",
@@ -4653,7 +4676,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1581",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1477",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4661,7 +4684,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1581
+        "line": 1477
       },
       "fix": {
         "kind": "command",
@@ -4676,7 +4699,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1603",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1582",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4684,7 +4707,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1603
+        "line": 1582
       },
       "fix": {
         "kind": "command",
@@ -4699,7 +4722,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1726",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1604",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4707,7 +4730,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1726
+        "line": 1604
       },
       "fix": {
         "kind": "command",
@@ -4722,7 +4745,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1760",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1722",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4730,7 +4753,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1760
+        "line": 1722
       },
       "fix": {
         "kind": "command",
@@ -4745,7 +4768,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1775",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1756",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4753,7 +4776,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1775
+        "line": 1756
       },
       "fix": {
         "kind": "command",
@@ -4768,7 +4791,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1787",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1771",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4776,7 +4799,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1787
+        "line": 1771
       },
       "fix": {
         "kind": "command",
@@ -4791,7 +4814,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1801",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1783",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4799,7 +4822,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1801
+        "line": 1783
       },
       "fix": {
         "kind": "command",
@@ -4814,7 +4837,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1819",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1797",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4822,7 +4845,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1819
+        "line": 1797
       },
       "fix": {
         "kind": "command",
@@ -4837,7 +4860,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1912",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1815",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4845,7 +4868,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1912
+        "line": 1815
       },
       "fix": {
         "kind": "command",
@@ -4860,7 +4883,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1970",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1908",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4868,7 +4891,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 1970
+        "line": 1908
       },
       "fix": {
         "kind": "command",
@@ -4883,7 +4906,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2011",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:1966",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4891,7 +4914,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2011
+        "line": 1966
       },
       "fix": {
         "kind": "command",
@@ -4906,7 +4929,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2099",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2007",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4914,7 +4937,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2099
+        "line": 2007
       },
       "fix": {
         "kind": "command",
@@ -4929,7 +4952,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2148",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2095",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4937,7 +4960,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2148
+        "line": 2095
       },
       "fix": {
         "kind": "command",
@@ -4952,7 +4975,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2164",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2144",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4960,7 +4983,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2164
+        "line": 2144
       },
       "fix": {
         "kind": "command",
@@ -4975,7 +4998,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2192",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2160",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -4983,7 +5006,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2192
+        "line": 2160
       },
       "fix": {
         "kind": "command",
@@ -4998,7 +5021,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2246",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2188",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5006,7 +5029,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2246
+        "line": 2188
       },
       "fix": {
         "kind": "command",
@@ -5021,7 +5044,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2258",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2242",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5029,7 +5052,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2258
+        "line": 2242
       },
       "fix": {
         "kind": "command",
@@ -5044,7 +5067,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2289",
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2254",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5052,7 +5075,30 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/home/mode2_convoye.dart",
-        "line": 2289
+        "line": 2254
+      },
+      "fix": {
+        "kind": "command",
+        "title": "Explain this rule",
+        "command": "saropaLints.explainRule",
+        "args": [
+          {
+            "ruleId": "deprecated_member_use"
+          }
+        ]
+      },
+      "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
+    },
+    {
+      "id": "lints:deprecated_member_use:lib/screens/home/mode2_convoye.dart:2285",
+      "source": "lints",
+      "severity": "info",
+      "category": "other",
+      "title": "'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.\nTry replacing the use of the deprecated member with the replacement.",
+      "ruleId": "deprecated_member_use",
+      "location": {
+        "file": "lib/screens/home/mode2_convoye.dart",
+        "line": 2285
       },
       "fix": {
         "kind": "command",
@@ -5734,7 +5780,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:216",
+      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:217",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5742,7 +5788,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
-        "line": 216
+        "line": 217
       },
       "fix": {
         "kind": "command",
@@ -5757,7 +5803,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:257",
+      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:263",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5765,7 +5811,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
-        "line": 257
+        "line": 263
       },
       "fix": {
         "kind": "command",
@@ -5780,7 +5826,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:359",
+      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:365",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5788,7 +5834,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
-        "line": 359
+        "line": 365
       },
       "fix": {
         "kind": "command",
@@ -5803,7 +5849,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:369",
+      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:375",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5811,7 +5857,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
-        "line": 369
+        "line": 375
       },
       "fix": {
         "kind": "command",
@@ -5826,7 +5872,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:454",
+      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:460",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5834,7 +5880,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
-        "line": 454
+        "line": 460
       },
       "fix": {
         "kind": "command",
@@ -5849,7 +5895,7 @@
       "docUri": "https://github.com/saropa/saropa_lints/blob/main/ROADMAP.md"
     },
     {
-      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:472",
+      "id": "lints:deprecated_member_use:lib/screens/trajets/trajets_disponibles_screen.dart:478",
       "source": "lints",
       "severity": "info",
       "category": "other",
@@ -5857,7 +5903,7 @@
       "ruleId": "deprecated_member_use",
       "location": {
         "file": "lib/screens/trajets/trajets_disponibles_screen.dart",
-        "line": 472
+        "line": 478
       },
       "fix": {
         "kind": "command",
